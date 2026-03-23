@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "c": {
+      "item": "minecraft:copper_ingot"
+    },
+    "p": {
+      "item": "minecraft:heart_of_the_sea"
+    }
+  },
+  "pattern": [
+    " p ",
+    "c c"
+  ],
+  "result": {
+    "id": "cluttered:mermaid_pearl",
+    "count": 1
+  },
+  "show_notification": false
+}

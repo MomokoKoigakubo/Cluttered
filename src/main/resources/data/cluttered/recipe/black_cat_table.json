@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "p": {
+      "item": "cluttered:willow_planks"
+    },
+    "t": {
+      "item": "cluttered:subway_tiles_purple"
+    }
+  },
+  "pattern": [
+    "ttt",
+    "p p",
+    "p p"
+  ],
+  "result": {
+    "id": "cluttered:black_cat_table",
+    "count": 1
+  },
+  "show_notification": false
+}

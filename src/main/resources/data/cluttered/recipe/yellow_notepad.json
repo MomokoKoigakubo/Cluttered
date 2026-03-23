@@ -1,0 +1,27 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "c": {
+      "tag": "minecraft:coals"
+    },
+    "g": {
+      "item": "minecraft:yellow_dye"
+    },
+    "p": {
+      "item": "minecraft:paper"
+    },
+    "s": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "gcs",
+    "ppp"
+  ],
+  "result": {
+    "id": "cluttered:yellow_notepad",
+    "count": 1
+  },
+  "show_notification": false
+}

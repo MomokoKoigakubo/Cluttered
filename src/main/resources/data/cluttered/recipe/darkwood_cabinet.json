@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "b": {
+      "item": "minecraft:barrel"
+    },
+    "j": {
+      "item": "minecraft:glass_bottle"
+    },
+    "r": {
+      "item": "minecraft:book"
+    },
+    "s": {
+      "item": "minecraft:spruce_slab"
+    }
+  },
+  "pattern": [
+    "ss",
+    "jr",
+    "bb"
+  ],
+  "result": {
+    "id": "cluttered:darkwood_cabinet",
+    "count": 1
+  },
+  "show_notification": false
+}

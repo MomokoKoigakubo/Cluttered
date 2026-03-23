@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "h": {
+      "item": "minecraft:honeycomb_block"
+    },
+    "l": {
+      "item": "minecraft:redstone_lamp"
+    },
+    "m": {
+      "item": "minecraft:moss_carpet"
+    }
+  },
+  "pattern": [
+    "h",
+    "l",
+    "m"
+  ],
+  "result": {
+    "id": "cluttered:honeycomb_lamp",
+    "count": 1
+  },
+  "show_notification": false
+}

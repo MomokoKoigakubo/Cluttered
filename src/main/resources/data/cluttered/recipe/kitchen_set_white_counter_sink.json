@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "b": {
+      "item": "minecraft:bucket"
+    },
+    "d": {
+      "item": "minecraft:white_dye"
+    },
+    "p": {
+      "tag": "minecraft:planks"
+    },
+    "s": {
+      "tag": "minecraft:stone_crafting_materials"
+    }
+  },
+  "pattern": [
+    "sbs",
+    "pdp",
+    "ppp"
+  ],
+  "result": {
+    "id": "cluttered:kitchen_set_white_counter_sink",
+    "count": 1
+  },
+  "show_notification": false
+}

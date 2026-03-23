@@ -1,0 +1,20 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "g": {
+      "tag": "minecraft:fence_gates"
+    },
+    "t": {
+      "tag": "minecraft:wooden_fences"
+    }
+  },
+  "pattern": [
+    "tgt"
+  ],
+  "result": {
+    "id": "cluttered:wooden_picket_fence_gate",
+    "count": 1
+  },
+  "show_notification": false
+}

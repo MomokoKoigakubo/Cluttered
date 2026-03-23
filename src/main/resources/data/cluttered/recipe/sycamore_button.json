@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "cluttered:sycamore_planks"
+    }
+  ],
+  "result": {
+    "id": "cluttered:sycamore_button",
+    "count": 1
+  }
+}

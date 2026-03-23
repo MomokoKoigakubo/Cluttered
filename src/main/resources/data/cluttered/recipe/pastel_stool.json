@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "c": {
+      "item": "minecraft:cyan_wool"
+    },
+    "p": {
+      "item": "minecraft:purple_wool"
+    }
+  },
+  "pattern": [
+    "ccc",
+    "p p"
+  ],
+  "result": {
+    "id": "cluttered:pastel_stool",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,39 @@
+{
+    "multipart": [
+        {
+            "when": {
+                "facing": "north"
+            },
+            "apply": {
+                "model": "cluttered:block/endtable_periwinkle"
+            }
+        },
+        {
+            "when": {
+                "facing": "east"
+            },
+            "apply": {
+                "model": "cluttered:block/endtable_periwinkle",
+                "y": 90
+            }
+        },
+        {
+            "when": {
+                "facing": "south"
+            },
+            "apply": {
+                "model": "cluttered:block/endtable_periwinkle",
+                "y": 180
+            }
+        },
+        {
+            "when": {
+                "facing": "west"
+            },
+            "apply": {
+                "model": "cluttered:block/endtable_periwinkle",
+                "y": 270
+            }
+        }
+    ]
+}

@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "g": {
+      "item": "minecraft:glowstone_dust"
+    },
+    "s": {
+      "item": "minecraft:string"
+    }
+  },
+  "pattern": [
+    " sg",
+    "gg ",
+    " gg"
+  ],
+  "result": {
+    "id": "cluttered:moon_pendant",
+    "count": 1
+  },
+  "show_notification": false
+}

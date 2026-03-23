@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "b": {
+      "item": "minecraft:bookshelf"
+    },
+    "c": {
+      "item": "minecraft:blue_carpet"
+    },
+    "s": {
+      "item": "minecraft:spruce_slab"
+    },
+    "t": {
+      "item": "minecraft:light_blue_carpet"
+    }
+  },
+  "pattern": [
+    " ct",
+    "sss",
+    "bbb"
+  ],
+  "result": {
+    "id": "cluttered:darkwood_decorative_shelves_quilted",
+    "count": 1
+  },
+  "show_notification": false
+}

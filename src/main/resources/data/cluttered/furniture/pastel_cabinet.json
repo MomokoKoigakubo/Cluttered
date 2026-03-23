@@ -1,0 +1,13 @@
+{
+    "type": "storage",
+    "shape": [
+        0,
+        0,
+        0,
+        16,
+        16,
+        16
+    ],
+    "storageRows": 3,
+    "mapColor": "brown"
+}

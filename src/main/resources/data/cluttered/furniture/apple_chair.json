@@ -1,0 +1,13 @@
+{
+    "type": "chair",
+    "shape": [
+        0,
+        0,
+        0,
+        16,
+        16,
+        16
+    ],
+    "seatOffset": 0.6875,
+    "mapColor": "brown"
+}

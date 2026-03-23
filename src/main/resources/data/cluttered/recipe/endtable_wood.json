@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "b": {
+      "tag": "minecraft:wooden_buttons"
+    },
+    "p": {
+      "tag": "minecraft:wooden_slabs"
+    },
+    "s": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "ppp",
+    "sbs",
+    "s s"
+  ],
+  "result": {
+    "id": "cluttered:endtable_wood",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "c": {
+      "item": "minecraft:chest"
+    },
+    "p": {
+      "item": "cluttered:willow_planks"
+    },
+    "t": {
+      "item": "cluttered:subway_tiles_purple"
+    }
+  },
+  "pattern": [
+    "ttt",
+    "pcp",
+    "ppp"
+  ],
+  "result": {
+    "id": "cluttered:black_cat_counter_drawers",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "b": {
+      "item": "minecraft:brown_mushroom"
+    },
+    "g": {
+      "item": "minecraft:glass_bottle"
+    },
+    "m": {
+      "item": "minecraft:red_mushroom"
+    }
+  },
+  "pattern": [
+    "mb",
+    "gg"
+  ],
+  "result": {
+    "id": "cluttered:mushroom_jars",
+    "count": 1
+  },
+  "show_notification": false
+}

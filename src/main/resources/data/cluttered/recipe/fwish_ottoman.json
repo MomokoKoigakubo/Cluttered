@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "b": {
+      "item": "minecraft:blue_wool"
+    },
+    "f": {
+      "tag": "minecraft:fishes"
+    }
+  },
+  "pattern": [
+    "bbb",
+    "fff"
+  ],
+  "result": {
+    "id": "cluttered:fwish_ottoman",
+    "count": 1
+  },
+  "show_notification": false
+}

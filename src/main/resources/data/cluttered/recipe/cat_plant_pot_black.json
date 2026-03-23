@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "b": {
+      "item": "minecraft:black_dye"
+    },
+    "f": {
+      "tag": "minecraft:flowers"
+    },
+    "p": {
+      "item": "minecraft:flower_pot"
+    }
+  },
+  "pattern": [
+    " f ",
+    "bpb",
+    " b "
+  ],
+  "result": {
+    "id": "cluttered:cat_plant_pot_black",
+    "count": 1
+  },
+  "show_notification": false
+}

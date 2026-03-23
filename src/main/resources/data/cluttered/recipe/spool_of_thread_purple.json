@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "g": {
+      "item": "minecraft:purple_dye"
+    },
+    "p": {
+      "tag": "minecraft:planks"
+    },
+    "s": {
+      "item": "minecraft:string"
+    }
+  },
+  "pattern": [
+    "sps",
+    "sgs",
+    "sps"
+  ],
+  "result": {
+    "id": "cluttered:spool_of_thread_purple",
+    "count": 1
+  },
+  "show_notification": false
+}

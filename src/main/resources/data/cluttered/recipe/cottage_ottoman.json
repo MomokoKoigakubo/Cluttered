@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "p": {
+      "item": "minecraft:pink_wool"
+    },
+    "w": {
+      "item": "minecraft:white_wool"
+    }
+  },
+  "pattern": [
+    "pwp",
+    "pwp"
+  ],
+  "result": {
+    "id": "cluttered:cottage_ottoman",
+    "count": 1
+  },
+  "show_notification": false
+}

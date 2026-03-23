@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "f": {
+      "item": "cluttered:marble_picket_fence"
+    },
+    "p": {
+      "item": "cluttered:marble_slab"
+    }
+  },
+  "pattern": [
+    "fff",
+    "ppp",
+    "f f"
+  ],
+  "result": {
+    "id": "cluttered:cupid_bench",
+    "count": 1
+  },
+  "show_notification": false
+}

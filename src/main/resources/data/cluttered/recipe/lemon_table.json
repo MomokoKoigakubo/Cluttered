@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "l": {
+      "item": "minecraft:lime_concrete"
+    },
+    "y": {
+      "item": "minecraft:yellow_concrete"
+    }
+  },
+  "pattern": [
+    "yyy",
+    "yyy",
+    " l "
+  ],
+  "result": {
+    "id": "cluttered:lemon_table",
+    "count": 1
+  },
+  "show_notification": false
+}

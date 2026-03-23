@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "c": {
+      "item": "minecraft:pink_carpet"
+    },
+    "f": {
+      "item": "minecraft:sunflower"
+    },
+    "p": {
+      "item": "cluttered:sycamore_planks"
+    },
+    "s": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "cfc",
+    "ppp",
+    "s s"
+  ],
+  "result": {
+    "id": "cluttered:nightstand_green",
+    "count": 1
+  },
+  "show_notification": false
+}

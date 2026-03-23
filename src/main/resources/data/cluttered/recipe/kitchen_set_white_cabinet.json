@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "c": {
+      "item": "minecraft:chest"
+    },
+    "d": {
+      "item": "minecraft:white_dye"
+    },
+    "p": {
+      "tag": "minecraft:planks"
+    }
+  },
+  "pattern": [
+    "pdp",
+    "pcp",
+    "pdp"
+  ],
+  "result": {
+    "id": "cluttered:kitchen_set_white_cabinet",
+    "count": 1
+  },
+  "show_notification": false
+}

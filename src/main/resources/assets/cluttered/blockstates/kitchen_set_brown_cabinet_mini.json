@@ -1,0 +1,39 @@
+{
+    "multipart": [
+        {
+            "when": {
+                "facing": "north"
+            },
+            "apply": {
+                "model": "cluttered:block/kitchen_set_brown_cabinet_mini"
+            }
+        },
+        {
+            "when": {
+                "facing": "east"
+            },
+            "apply": {
+                "model": "cluttered:block/kitchen_set_brown_cabinet_mini",
+                "y": 90
+            }
+        },
+        {
+            "when": {
+                "facing": "south"
+            },
+            "apply": {
+                "model": "cluttered:block/kitchen_set_brown_cabinet_mini",
+                "y": 180
+            }
+        },
+        {
+            "when": {
+                "facing": "west"
+            },
+            "apply": {
+                "model": "cluttered:block/kitchen_set_brown_cabinet_mini",
+                "y": 270
+            }
+        }
+    ]
+}

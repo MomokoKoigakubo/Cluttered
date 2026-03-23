@@ -1,0 +1,16 @@
+{
+    "type": "multiblock_chair",
+    "maxPart": 2,
+    "multiblockShape": [
+        [
+            [
+                1
+            ],
+            [
+                2
+            ]
+        ]
+    ],
+    "seatOffset": 1,
+    "mapColor": "brown"
+}

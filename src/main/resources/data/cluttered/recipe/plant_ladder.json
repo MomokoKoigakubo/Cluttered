@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "l": {
+      "item": "minecraft:ladder"
+    },
+    "p": {
+      "item": "minecraft:flower_pot"
+    },
+    "s": {
+      "tag": "minecraft:wooden_slabs"
+    }
+  },
+  "pattern": [
+    "lp ",
+    "lsp",
+    "lss"
+  ],
+  "result": {
+    "id": "cluttered:plant_ladder",
+    "count": 1
+  },
+  "show_notification": false
+}

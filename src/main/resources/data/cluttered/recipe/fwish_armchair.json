@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "f": {
+      "tag": "minecraft:fishes"
+    },
+    "s": {
+      "tag": "minecraft:wooden_slabs"
+    }
+  },
+  "pattern": [
+    "fsf",
+    "fsf"
+  ],
+  "result": {
+    "id": "cluttered:fwish_armchair",
+    "count": 1
+  },
+  "show_notification": false
+}

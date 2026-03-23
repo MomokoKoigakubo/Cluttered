@@ -1,0 +1,21 @@
+# Gradle
+.gradle/
+build/
+
+# IDE
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+
+# Fabric
+run/
+remappedSrc/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude
+.claude/

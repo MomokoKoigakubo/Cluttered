@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "l": {
+      "item": "minecraft:lectern"
+    },
+    "s": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    " l ",
+    " s ",
+    "s s"
+  ],
+  "result": {
+    "id": "cluttered:antique_book_stand",
+    "count": 1
+  },
+  "show_notification": false
+}

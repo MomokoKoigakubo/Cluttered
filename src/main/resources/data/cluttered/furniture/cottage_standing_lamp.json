@@ -1,0 +1,18 @@
+{
+    "type": "lamp",
+    "maxPart": 2,
+    "multiblockShape": [
+        [
+            [
+                1
+            ]
+        ],
+        [
+            [
+                2
+            ]
+        ]
+    ],
+    "mapColor": "brown",
+    "lightLevel": 15
+}

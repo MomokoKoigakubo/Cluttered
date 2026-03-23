@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "tag": "minecraft:red_mushroom_logs"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "cluttered:red_mushroom_planks"
+  }
+}

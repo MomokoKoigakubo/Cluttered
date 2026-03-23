@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "p": {
+      "tag": "minecraft:planks"
+    },
+    "s": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "ppp",
+    " s ",
+    "s s"
+  ],
+  "result": {
+    "id": "cluttered:antique_mini_table",
+    "count": 1
+  },
+  "show_notification": false
+}

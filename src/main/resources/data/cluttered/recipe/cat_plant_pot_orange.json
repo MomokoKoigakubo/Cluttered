@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "f": {
+      "tag": "minecraft:flowers"
+    },
+    "o": {
+      "item": "minecraft:orange_dye"
+    },
+    "p": {
+      "item": "minecraft:flower_pot"
+    }
+  },
+  "pattern": [
+    " f ",
+    "opo",
+    " o "
+  ],
+  "result": {
+    "id": "cluttered:cat_plant_pot_orange",
+    "count": 1
+  },
+  "show_notification": false
+}

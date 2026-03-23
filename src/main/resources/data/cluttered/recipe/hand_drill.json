@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "i": {
+      "item": "minecraft:iron_ingot"
+    },
+    "l": {
+      "item": "minecraft:lever"
+    },
+    "p": {
+      "tag": "minecraft:planks"
+    },
+    "s": {
+      "item": "minecraft:stonecutter"
+    }
+  },
+  "pattern": [
+    "s ",
+    "il",
+    "pi"
+  ],
+  "result": {
+    "id": "cluttered:hand_drill",
+    "count": 1
+  },
+  "show_notification": false
+}

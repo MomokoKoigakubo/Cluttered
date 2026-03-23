@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "f": {
+      "tag": "minecraft:wooden_fences"
+    },
+    "g": {
+      "item": "minecraft:green_dye"
+    },
+    "s": {
+      "tag": "minecraft:wooden_slabs"
+    }
+  },
+  "pattern": [
+    "gsg",
+    " f ",
+    " f "
+  ],
+  "result": {
+    "id": "cluttered:puzzle_piece_table_green",
+    "count": 1
+  },
+  "show_notification": false
+}

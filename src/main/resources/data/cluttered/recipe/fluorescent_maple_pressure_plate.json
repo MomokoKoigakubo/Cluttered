@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "p": {
+      "item": "cluttered:fluorescent_maple_planks"
+    }
+  },
+  "pattern": [
+    "pp"
+  ],
+  "result": {
+    "id": "cluttered:fluorescent_maple_pressure_plate",
+    "count": 1
+  },
+  "show_notification": false
+}

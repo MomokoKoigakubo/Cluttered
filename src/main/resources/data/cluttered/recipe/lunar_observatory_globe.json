@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "b": {
+      "item": "minecraft:gold_block"
+    },
+    "g": {
+      "item": "minecraft:gold_ingot"
+    }
+  },
+  "pattern": [
+    "gbg",
+    " g ",
+    " g "
+  ],
+  "result": {
+    "id": "cluttered:lunar_observatory_globe",
+    "count": 1
+  },
+  "show_notification": false
+}

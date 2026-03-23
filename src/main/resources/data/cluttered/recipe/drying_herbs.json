@@ -1,0 +1,24 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "f": {
+      "item": "minecraft:fern"
+    },
+    "g": {
+      "item": "minecraft:short_grass"
+    },
+    "s": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "sss",
+    "gfg"
+  ],
+  "result": {
+    "id": "cluttered:drying_herbs",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "c": {
+      "item": "minecraft:cactus"
+    },
+    "d": {
+      "item": "minecraft:yellow_dye"
+    },
+    "g": {
+      "item": "minecraft:short_grass"
+    }
+  },
+  "pattern": [
+    "g",
+    "c",
+    "d"
+  ],
+  "result": {
+    "id": "cluttered:pineapple",
+    "count": 1
+  },
+  "show_notification": false
+}

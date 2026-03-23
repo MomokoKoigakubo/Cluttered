@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "p": {
+      "item": "minecraft:paper"
+    },
+    "w": {
+      "item": "minecraft:honeycomb"
+    }
+  },
+  "pattern": [
+    " w ",
+    "ppp"
+  ],
+  "result": {
+    "id": "cluttered:envelope_stack",
+    "count": 1
+  },
+  "show_notification": false
+}

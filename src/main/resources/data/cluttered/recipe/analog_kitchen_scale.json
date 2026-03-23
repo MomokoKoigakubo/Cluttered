@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "c": {
+      "item": "minecraft:compass"
+    },
+    "i": {
+      "item": "minecraft:iron_ingot"
+    },
+    "p": {
+      "tag": "minecraft:wooden_pressure_plates"
+    }
+  },
+  "pattern": [
+    " p ",
+    " c ",
+    "iii"
+  ],
+  "result": {
+    "id": "cluttered:analog_kitchen_scale",
+    "count": 1
+  },
+  "show_notification": false
+}

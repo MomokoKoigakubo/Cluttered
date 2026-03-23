@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "b": {
+      "item": "minecraft:birch_planks"
+    },
+    "s": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "b  ",
+    "sbb",
+    "b b"
+  ],
+  "result": {
+    "id": "cluttered:cottage_chair",
+    "count": 1
+  },
+  "show_notification": false
+}

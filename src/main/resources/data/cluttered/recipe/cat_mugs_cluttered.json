@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "p": {
+      "item": "minecraft:flower_pot"
+    }
+  },
+  "pattern": [
+    "ppp"
+  ],
+  "result": {
+    "id": "cluttered:cat_mugs_cluttered",
+    "count": 1
+  },
+  "show_notification": false
+}

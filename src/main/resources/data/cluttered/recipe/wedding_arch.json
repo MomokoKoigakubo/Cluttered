@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "f": {
+      "item": "cluttered:wooden_picket_fence"
+    }
+  },
+  "pattern": [
+    "fff",
+    "f f",
+    "f f"
+  ],
+  "result": {
+    "id": "cluttered:wedding_arch",
+    "count": 1
+  },
+  "show_notification": false
+}

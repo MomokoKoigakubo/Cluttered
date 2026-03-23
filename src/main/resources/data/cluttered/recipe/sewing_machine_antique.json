@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "i": {
+      "item": "minecraft:iron_ingot"
+    },
+    "p": {
+      "item": "minecraft:heavy_weighted_pressure_plate"
+    },
+    "t": {
+      "item": "minecraft:string"
+    }
+  },
+  "pattern": [
+    "iii",
+    "i t",
+    "iip"
+  ],
+  "result": {
+    "id": "cluttered:sewing_machine_antique",
+    "count": 1
+  },
+  "show_notification": false
+}

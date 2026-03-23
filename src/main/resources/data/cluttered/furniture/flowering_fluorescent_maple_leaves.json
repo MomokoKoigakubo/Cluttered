@@ -1,0 +1,6 @@
+{
+    "type": "lamp",
+    "shape": [0, 0, 0, 16, 16, 16],
+    "lightLevel": 12,
+    "mapColor": "light_blue"
+}

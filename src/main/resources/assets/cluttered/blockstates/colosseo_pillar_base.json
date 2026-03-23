@@ -1,0 +1,1 @@
+{"multipart":[{"when":{"facing":"north"},"apply":{"model":"cluttered:block/colosseo_pillar_base"}},{"when":{"facing":"east"},"apply":{"model":"cluttered:block/colosseo_pillar_base","y":90}},{"when":{"facing":"south"},"apply":{"model":"cluttered:block/colosseo_pillar_base","y":180}},{"when":{"facing":"west"},"apply":{"model":"cluttered:block/colosseo_pillar_base","y":270}}]}

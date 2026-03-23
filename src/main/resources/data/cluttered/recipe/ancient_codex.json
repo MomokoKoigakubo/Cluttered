@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "l": {
+      "item": "minecraft:lectern"
+    },
+    "p": {
+      "tag": "minecraft:wooden_slabs"
+    },
+    "s": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    " l ",
+    " s ",
+    "ppp"
+  ],
+  "result": {
+    "id": "cluttered:ancient_codex",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,13 @@
+{
+    "type": "multiblock_bed",
+    "maxPart": 2,
+    "multiblockShape": [
+        [
+            [
+                1,
+                2
+            ]
+        ]
+    ],
+    "mapColor": "brown"
+}

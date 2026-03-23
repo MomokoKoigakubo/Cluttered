@@ -1,0 +1,9 @@
+{
+  "multipart": [
+    {
+      "apply": {
+        "model": "cluttered:block/willow_sapling"
+      }
+    }
+  ]
+}

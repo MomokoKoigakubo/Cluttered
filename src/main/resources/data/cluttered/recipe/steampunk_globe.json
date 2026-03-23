@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "c": {
+      "item": "minecraft:copper_ingot"
+    },
+    "m": {
+      "item": "cluttered:antique_map"
+    },
+    "s": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    " c ",
+    "cmc",
+    "s s"
+  ],
+  "result": {
+    "id": "cluttered:steampunk_globe",
+    "count": 1
+  },
+  "show_notification": false
+}

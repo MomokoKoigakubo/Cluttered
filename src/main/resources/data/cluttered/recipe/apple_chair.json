@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "a": {
+      "item": "minecraft:apple"
+    },
+    "p": {
+      "tag": "minecraft:planks"
+    },
+    "s": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "a  ",
+    "ppp",
+    "s s"
+  ],
+  "result": {
+    "id": "cluttered:apple_chair",
+    "count": 1
+  },
+  "show_notification": false
+}

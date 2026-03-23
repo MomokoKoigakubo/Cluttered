@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "l": {
+      "item": "minecraft:lightning_rod"
+    },
+    "p": {
+      "item": "minecraft:tinted_glass"
+    },
+    "r": {
+      "item": "cluttered:blue_mushroom_cap"
+    },
+    "s": {
+      "item": "minecraft:redstone"
+    }
+  },
+  "pattern": [
+    " l ",
+    "rpr",
+    "rsr"
+  ],
+  "result": {
+    "id": "cluttered:blue_mushroom_tv",
+    "count": 1
+  },
+  "show_notification": false
+}

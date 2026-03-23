@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "c": {
+      "item": "minecraft:pink_concrete"
+    },
+    "w": {
+      "item": "minecraft:pink_wool"
+    }
+  },
+  "pattern": [
+    "www",
+    "cwc"
+  ],
+  "result": {
+    "id": "cluttered:lovely_love_seat_basic",
+    "count": 1
+  },
+  "show_notification": false
+}

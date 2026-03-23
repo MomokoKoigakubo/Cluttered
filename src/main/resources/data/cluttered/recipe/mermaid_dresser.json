@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "c": {
+      "item": "minecraft:chest"
+    },
+    "n": {
+      "item": "minecraft:nautilus_shell"
+    },
+    "p": {
+      "item": "minecraft:prismarine_shard"
+    }
+  },
+  "pattern": [
+    "pnp",
+    "pcp",
+    "ppp"
+  ],
+  "result": {
+    "id": "cluttered:mermaid_dresser",
+    "count": 1
+  },
+  "show_notification": false
+}

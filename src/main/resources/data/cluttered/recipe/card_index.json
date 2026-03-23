@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "c": {
+      "item": "minecraft:chest"
+    },
+    "n": {
+      "item": "minecraft:paper"
+    },
+    "p": {
+      "tag": "minecraft:planks"
+    }
+  },
+  "pattern": [
+    "ppp",
+    "cnc",
+    "ppp"
+  ],
+  "result": {
+    "id": "cluttered:card_index",
+    "count": 1
+  },
+  "show_notification": false
+}

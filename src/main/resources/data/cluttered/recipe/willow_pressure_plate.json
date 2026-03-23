@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "building",
+  "key": {
+    "p": {
+      "item": "cluttered:willow_planks"
+    }
+  },
+  "pattern": [
+    "pp"
+  ],
+  "result": {
+    "id": "cluttered:willow_pressure_plate",
+    "count": 1
+  },
+  "show_notification": false
+}

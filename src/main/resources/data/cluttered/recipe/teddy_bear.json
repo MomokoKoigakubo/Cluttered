@@ -1,0 +1,19 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "b": {
+      "item": "minecraft:brown_wool"
+    }
+  },
+  "pattern": [
+    " b ",
+    "bbb",
+    "b b"
+  ],
+  "result": {
+    "id": "cluttered:teddy_bear",
+    "count": 1
+  },
+  "show_notification": false
+}

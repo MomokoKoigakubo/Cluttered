@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "cluttered:blue_mushroom_planks"
+    }
+  ],
+  "result": {
+    "id": "cluttered:blue_mushroom_button",
+    "count": 1
+  }
+}

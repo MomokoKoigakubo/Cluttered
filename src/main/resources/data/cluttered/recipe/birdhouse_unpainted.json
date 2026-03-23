@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "f": {
+      "item": "minecraft:feather"
+    },
+    "p": {
+      "tag": "minecraft:planks"
+    },
+    "s": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    " p ",
+    "pfp",
+    "psp"
+  ],
+  "result": {
+    "id": "cluttered:birdhouse_unpainted",
+    "count": 1
+  },
+  "show_notification": false
+}

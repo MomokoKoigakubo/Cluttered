@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "p": {
+      "item": "minecraft:pink_carpet"
+    },
+    "r": {
+      "item": "minecraft:red_carpet"
+    },
+    "s": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "sss",
+    "ppp",
+    "rrr"
+  ],
+  "result": {
+    "id": "cluttered:hanging_cloth",
+    "count": 1
+  },
+  "show_notification": false
+}

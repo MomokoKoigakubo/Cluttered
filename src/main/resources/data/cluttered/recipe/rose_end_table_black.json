@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "d": {
+      "item": "minecraft:black_dye"
+    },
+    "p": {
+      "tag": "minecraft:wooden_slabs"
+    },
+    "r": {
+      "item": "minecraft:rose_bush"
+    },
+    "s": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "prp",
+    "sds",
+    "s s"
+  ],
+  "result": {
+    "id": "cluttered:rose_end_table_black",
+    "count": 1
+  },
+  "show_notification": false
+}

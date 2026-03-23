@@ -1,0 +1,17 @@
+{
+    "type": "multiblock",
+    "maxPart": 4,
+    "multiblockShape": [
+        [
+            [
+                1,
+                3
+            ],
+            [
+                2,
+                4
+            ]
+        ]
+    ],
+    "mapColor": "brown"
+}

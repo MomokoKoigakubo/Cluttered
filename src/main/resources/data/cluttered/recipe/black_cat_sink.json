@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "b": {
+      "item": "minecraft:bucket"
+    },
+    "p": {
+      "item": "cluttered:willow_planks"
+    },
+    "t": {
+      "item": "cluttered:subway_tiles_purple"
+    }
+  },
+  "pattern": [
+    "tbt",
+    "ppp",
+    "ppp"
+  ],
+  "result": {
+    "id": "cluttered:black_cat_sink",
+    "count": 1
+  },
+  "show_notification": false
+}

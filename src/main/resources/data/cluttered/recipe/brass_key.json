@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "c": {
+      "item": "minecraft:copper_ingot"
+    },
+    "n": {
+      "item": "minecraft:iron_nugget"
+    }
+  },
+  "pattern": [
+    "cc",
+    "c ",
+    "cn"
+  ],
+  "result": {
+    "id": "cluttered:brass_key",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "misc",
+  "ingredients": [
+    {
+      "item": "cluttered:willow_planks"
+    }
+  ],
+  "result": {
+    "id": "cluttered:willow_button",
+    "count": 1
+  }
+}

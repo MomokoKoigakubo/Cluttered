@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "c": {
+      "item": "minecraft:campfire"
+    },
+    "i": {
+      "item": "minecraft:iron_ingot"
+    }
+  },
+  "pattern": [
+    " i ",
+    "iii",
+    "ici"
+  ],
+  "result": {
+    "id": "cluttered:tarrytown_stove",
+    "count": 1
+  },
+  "show_notification": false
+}

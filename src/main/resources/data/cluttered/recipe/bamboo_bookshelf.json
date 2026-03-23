@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "b": {
+      "item": "minecraft:bamboo_block"
+    },
+    "s": {
+      "item": "minecraft:bookshelf"
+    }
+  },
+  "pattern": [
+    "bsb",
+    "bsb",
+    "bsb"
+  ],
+  "result": {
+    "id": "cluttered:bamboo_bookshelf",
+    "count": 1
+  },
+  "show_notification": false
+}

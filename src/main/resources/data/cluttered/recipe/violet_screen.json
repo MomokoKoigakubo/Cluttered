@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "f": {
+      "tag": "minecraft:wooden_fences"
+    },
+    "p": {
+      "item": "minecraft:peony"
+    }
+  },
+  "pattern": [
+    "fff",
+    "ppp",
+    "fff"
+  ],
+  "result": {
+    "id": "cluttered:violet_screen",
+    "count": 1
+  },
+  "show_notification": false
+}

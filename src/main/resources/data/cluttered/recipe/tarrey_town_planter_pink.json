@@ -1,0 +1,25 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "b": {
+      "item": "minecraft:bone_block"
+    },
+    "d": {
+      "item": "minecraft:dirt"
+    },
+    "w": {
+      "item": "cluttered:crabapple_planks"
+    }
+  },
+  "pattern": [
+    "wdw",
+    "wbw",
+    "wbw"
+  ],
+  "result": {
+    "id": "cluttered:tarrey_town_planter_pink",
+    "count": 1
+  },
+  "show_notification": false
+}

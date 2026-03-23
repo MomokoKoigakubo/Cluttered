@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "c": {
+      "item": "minecraft:flower_pot"
+    },
+    "p": {
+      "item": "minecraft:blue_dye"
+    }
+  },
+  "pattern": [
+    "p p",
+    "pcp"
+  ],
+  "result": {
+    "id": "cluttered:rover_mug",
+    "count": 1
+  },
+  "show_notification": false
+}

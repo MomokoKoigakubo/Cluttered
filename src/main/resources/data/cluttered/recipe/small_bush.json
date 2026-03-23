@@ -1,0 +1,21 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "l": {
+      "tag": "minecraft:leaves"
+    },
+    "s": {
+      "item": "minecraft:stick"
+    }
+  },
+  "pattern": [
+    "l",
+    "s"
+  ],
+  "result": {
+    "id": "cluttered:small_bush",
+    "count": 1
+  },
+  "show_notification": false
+}

@@ -1,0 +1,28 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "b": {
+      "item": "minecraft:cocoa_beans"
+    },
+    "i": {
+      "item": "minecraft:iron_ingot"
+    },
+    "l": {
+      "item": "minecraft:lever"
+    },
+    "p": {
+      "tag": "minecraft:planks"
+    }
+  },
+  "pattern": [
+    " il",
+    "ibi",
+    "ppp"
+  ],
+  "result": {
+    "id": "cluttered:coffee_grinder",
+    "count": 1
+  },
+  "show_notification": false
+}

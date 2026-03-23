@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "b": {
+      "item": "minecraft:book"
+    },
+    "g": {
+      "item": "minecraft:glowstone_dust"
+    }
+  },
+  "pattern": [
+    " b ",
+    "gbg",
+    " b "
+  ],
+  "result": {
+    "id": "cluttered:lunar_observatory_books",
+    "count": 1
+  },
+  "show_notification": false
+}

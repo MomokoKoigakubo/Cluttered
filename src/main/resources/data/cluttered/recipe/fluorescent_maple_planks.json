@@ -1,0 +1,13 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "category": "building",
+  "ingredients": [
+    {
+      "tag": "minecraft:fluorescent_maple_logs"
+    }
+  ],
+  "result": {
+    "count": 4,
+    "id": "cluttered:fluorescent_maple_planks"
+  }
+}

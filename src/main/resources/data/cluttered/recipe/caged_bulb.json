@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "key": {
+    "i": {
+      "item": "minecraft:iron_bars"
+    },
+    "l": {
+      "item": "minecraft:lantern"
+    }
+  },
+  "pattern": [
+    " i ",
+    "ili",
+    " i "
+  ],
+  "result": {
+    "id": "cluttered:caged_bulb",
+    "count": 1
+  },
+  "show_notification": false
+}
