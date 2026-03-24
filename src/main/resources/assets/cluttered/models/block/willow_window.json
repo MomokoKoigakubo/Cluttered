@@ -1,7 +1,7 @@
 {
   "parent": "minecraft:block/cube_all",
-  "render_type": "minecraft:cutout",
   "textures": {
-    "all": "cluttered:block/willow_window"
+    "all": "cluttered:block/willow_window",
+    "particle": "cluttered:block/willow_window"
   }
 }

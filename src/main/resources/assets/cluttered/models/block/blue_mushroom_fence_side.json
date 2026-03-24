@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:block/fence_side",
   "textures": {
-    "texture": "cluttered:block/blue_mushroom_planks"
+    "texture": "cluttered:block/blue_mushroom_planks",
+    "particle": "cluttered:block/blue_mushroom_planks"
   }
 }

@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "cluttered:garland_polaroid_a"
-    }
+    "cluttered:garland_polaroid_a"
   ],
   "result": {
     "id": "cluttered:garland_polaroid_b",

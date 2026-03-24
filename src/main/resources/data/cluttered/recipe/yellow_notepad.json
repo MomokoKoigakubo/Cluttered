@@ -2,18 +2,10 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "c": {
-      "tag": "minecraft:coals"
-    },
-    "g": {
-      "item": "minecraft:yellow_dye"
-    },
-    "p": {
-      "item": "minecraft:paper"
-    },
-    "s": {
-      "item": "minecraft:stick"
-    }
+    "c": "#minecraft:coals",
+    "g": "minecraft:yellow_dye",
+    "p": "minecraft:paper",
+    "s": "minecraft:stick"
   },
   "pattern": [
     "gcs",

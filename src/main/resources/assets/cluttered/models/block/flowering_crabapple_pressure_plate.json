@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:block/pressure_plate_up",
   "textures": {
-    "texture": "cluttered:block/flowering_crabapple_planks"
+    "texture": "cluttered:block/flowering_crabapple_planks",
+    "particle": "cluttered:block/flowering_crabapple_planks"
   }
 }

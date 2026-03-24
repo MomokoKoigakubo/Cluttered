@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "b": {
-      "item": "minecraft:bone"
-    },
-    "s": {
-      "tag": "minecraft:wooden_slabs"
-    },
-    "w": {
-      "tag": "minecraft:planks"
-    }
+    "b": "minecraft:bone",
+    "s": "#minecraft:wooden_slabs",
+    "w": "#minecraft:planks"
   },
   "pattern": [
     "sbs",

@@ -2,6 +2,7 @@
   "parent": "minecraft:item/generated",
   "render_type": "minecraft:translucent",
   "textures": {
-    "layer0": "cluttered:item/poplar_door"
+    "layer0": "cluttered:item/poplar_door",
+    "particle": "cluttered:item/poplar_door"
   }
 }

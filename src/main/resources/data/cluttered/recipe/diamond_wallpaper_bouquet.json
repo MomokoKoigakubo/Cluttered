@@ -2,18 +2,10 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "f": {
-      "tag": "minecraft:flowers"
-    },
-    "p": {
-      "item": "minecraft:paper"
-    },
-    "s": {
-      "item": "minecraft:stick"
-    },
-    "w": {
-      "tag": "minecraft:planks"
-    }
+    "f": "#minecraft:flowers",
+    "p": "minecraft:paper",
+    "s": "minecraft:stick",
+    "w": "#minecraft:planks"
   },
   "pattern": [
     "psp",

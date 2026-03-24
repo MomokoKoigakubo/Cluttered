@@ -1,1 +1,7 @@
-{"parent": "minecraft:block/cube_all", "textures": {"all": "cluttered:block/meander_deep_chalcedony"}}
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "cluttered:block/meander_deep_chalcedony",
+    "particle": "cluttered:block/meander_deep_chalcedony"
+  }
+}

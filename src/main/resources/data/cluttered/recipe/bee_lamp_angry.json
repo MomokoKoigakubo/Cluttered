@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "minecraft:redstone"
-    },
-    {
-      "item": "cluttered:bee_lamp"
-    }
+    "minecraft:redstone",
+    "cluttered:bee_lamp"
   ],
   "result": {
     "id": "cluttered:bee_lamp_angry",

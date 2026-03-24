@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "f": {
-      "tag": "minecraft:small_flowers"
-    },
-    "t": {
-      "tag": "minecraft:tall_flowers"
-    },
-    "w": {
-      "item": "cluttered:wicker_block"
-    }
+    "f": "#minecraft:small_flowers",
+    "t": "#minecraft:flowers",
+    "w": "cluttered:wicker_block"
   },
   "pattern": [
     "ftf",

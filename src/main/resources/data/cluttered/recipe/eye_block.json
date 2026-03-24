@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "minecraft:brain_coral_block"
-    },
-    "m": {
-      "item": "minecraft:beef"
-    },
-    "s": {
-      "item": "minecraft:spider_eye"
-    }
+    "b": "minecraft:brain_coral_block",
+    "m": "minecraft:beef",
+    "s": "minecraft:spider_eye"
   },
   "pattern": [
     "mmm",

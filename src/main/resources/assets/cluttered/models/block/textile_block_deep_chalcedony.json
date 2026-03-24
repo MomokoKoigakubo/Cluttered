@@ -3,6 +3,7 @@
   "textures": {
     "front": "cluttered:block/textile_block_deep_chalcedony",
     "side": "cluttered:block/textile_block_deep_chalcedony",
-    "top": "cluttered:block/textile_block_deep_chalcedony"
+    "top": "cluttered:block/textile_block_deep_chalcedony",
+    "particle": "cluttered:block/textile_block_deep_chalcedony"
   }
 }

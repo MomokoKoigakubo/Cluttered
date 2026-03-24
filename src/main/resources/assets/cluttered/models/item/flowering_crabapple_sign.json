@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "cluttered:item/flowering_crabapple_sign"
+    "layer0": "cluttered:item/flowering_crabapple_sign",
+    "particle": "cluttered:item/flowering_crabapple_sign"
   }
 }

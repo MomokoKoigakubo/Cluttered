@@ -2,6 +2,7 @@
   "parent": "minecraft:item/generated",
   "render_type": "minecraft:cutout",
   "textures": {
-    "layer0": "cluttered:item/wooden_french_door"
+    "layer0": "cluttered:item/wooden_french_door",
+    "particle": "cluttered:item/wooden_french_door"
   }
 }

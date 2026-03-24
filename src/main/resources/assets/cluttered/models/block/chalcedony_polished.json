@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "cluttered:block/chalcedony_polished"
+    "all": "cluttered:block/chalcedony_polished",
+    "particle": "cluttered:block/chalcedony_polished"
   }
 }

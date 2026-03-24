@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "f": {
-      "tag": "minecraft:flowers"
-    },
-    "p": {
-      "item": "minecraft:flower_pot"
-    }
+    "f": "#minecraft:flowers",
+    "p": "minecraft:flower_pot"
   },
   "pattern": [
     "ff",

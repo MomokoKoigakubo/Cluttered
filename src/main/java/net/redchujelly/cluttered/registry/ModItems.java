@@ -2,7 +2,9 @@ package net.redchujelly.cluttered.registry;
 
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.core.registries.Registries;
+import net.minecraft.resources.Identifier;
+import net.minecraft.resources.ResourceKey;
 import net.minecraft.world.item.BlockItem;
 import net.minecraft.world.item.HangingSignItem;
 import net.minecraft.world.item.Item;
@@ -22,10 +24,14 @@ public class ModItems {
 
     public static Item HAND_DRILL;
 
+    private static ResourceKey<Item> itemKey(String name) {
+        return ResourceKey.create(Registries.ITEM, Identifier.fromNamespaceAndPath(ClutteredMod.MOD_ID, name));
+    }
+
     public static void init() {
         HAND_DRILL = Registry.register(BuiltInRegistries.ITEM,
-                ResourceLocation.fromNamespaceAndPath(ClutteredMod.MOD_ID, "hand_drill"),
-                new HandDrillItem(new Item.Properties().stacksTo(1)));
+                Identifier.fromNamespaceAndPath(ClutteredMod.MOD_ID, "hand_drill"),
+                new HandDrillItem(new Item.Properties().setId(itemKey("hand_drill")).stacksTo(1)));
 
         Map<String, StandingSignBlock> standingSigns = new LinkedHashMap<>();
         Map<String, WallSignBlock> wallSigns = new LinkedHashMap<>();
@@ -33,7 +39,7 @@ public class ModItems {
         Map<String, WallHangingSignBlock> wallHangingSigns = new LinkedHashMap<>();
 
         for (var entry : ModBlocks.BLOCKS.entrySet()) {
-            ResourceLocation id = entry.getKey();
+            Identifier id = entry.getKey();
             Block block = entry.getValue();
             String name = id.getPath();
 
@@ -56,7 +62,7 @@ public class ModItems {
 
             Registry.register(
                     BuiltInRegistries.ITEM, id,
-                    new BlockItem(block, new Item.Properties())
+                    new BlockItem(block, new Item.Properties().setId(itemKey(name)).useBlockDescriptionPrefix())
             );
         }
 
@@ -66,8 +72,8 @@ public class ModItems {
             WallSignBlock wall = wallSigns.get(wood);
             if (wall != null) {
                 Registry.register(BuiltInRegistries.ITEM,
-                        ResourceLocation.fromNamespaceAndPath(ClutteredMod.MOD_ID, wood + "_sign"),
-                        new SignItem(new Item.Properties().stacksTo(16), standing, wall));
+                        Identifier.fromNamespaceAndPath(ClutteredMod.MOD_ID, wood + "_sign"),
+                        new SignItem(standing, wall, new Item.Properties().setId(itemKey(wood + "_sign")).stacksTo(16).useBlockDescriptionPrefix()));
             }
         }
 
@@ -77,8 +83,8 @@ public class ModItems {
             WallHangingSignBlock wallHanging = wallHangingSigns.get(wood);
             if (wallHanging != null) {
                 Registry.register(BuiltInRegistries.ITEM,
-                        ResourceLocation.fromNamespaceAndPath(ClutteredMod.MOD_ID, wood + "_hanging_sign"),
-                        new HangingSignItem(hanging, wallHanging, new Item.Properties().stacksTo(16)));
+                        Identifier.fromNamespaceAndPath(ClutteredMod.MOD_ID, wood + "_hanging_sign"),
+                        new HangingSignItem(hanging, wallHanging, new Item.Properties().setId(itemKey(wood + "_hanging_sign")).stacksTo(16).useBlockDescriptionPrefix()));
             }
         }
     }

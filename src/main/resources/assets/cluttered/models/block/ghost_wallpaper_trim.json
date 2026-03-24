@@ -2,6 +2,7 @@
   "parent": "minecraft:block/cube_column",
   "textures": {
     "end": "cluttered:block/ghost_wallpaper",
-    "side": "cluttered:block/ghost_wallpaper_trim"
+    "side": "cluttered:block/ghost_wallpaper_trim",
+    "particle": "cluttered:block/ghost_wallpaper"
   }
 }

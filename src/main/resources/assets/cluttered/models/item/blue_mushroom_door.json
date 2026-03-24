@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "cluttered:item/blue_mushroom_door"
+    "layer0": "cluttered:item/blue_mushroom_door",
+    "particle": "cluttered:item/blue_mushroom_door"
   }
 }

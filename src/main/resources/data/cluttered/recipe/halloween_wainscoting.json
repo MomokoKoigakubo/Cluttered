@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "j": {
-      "item": "minecraft:carved_pumpkin"
-    },
-    "s": {
-      "tag": "minecraft:wooden_slabs"
-    },
-    "w": {
-      "tag": "minecraft:planks"
-    }
+    "j": "minecraft:carved_pumpkin",
+    "s": "#minecraft:wooden_slabs",
+    "w": "#minecraft:planks"
   },
   "pattern": [
     "sjs",

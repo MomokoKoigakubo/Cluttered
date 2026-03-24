@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "g": {
-      "item": "cluttered:blue_mushroom_window"
-    }
+    "g": "cluttered:blue_mushroom_window"
   },
   "pattern": [
     "ggg",

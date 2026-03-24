@@ -3,6 +3,7 @@
   "textures": {
     "bottom": "cluttered:block/flowering_willow_planks",
     "side": "cluttered:block/flowering_willow_planks",
-    "top": "cluttered:block/flowering_willow_planks"
+    "top": "cluttered:block/flowering_willow_planks",
+    "particle": "cluttered:block/flowering_willow_planks"
   }
 }

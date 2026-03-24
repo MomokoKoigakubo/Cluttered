@@ -2,18 +2,10 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "c": {
-      "item": "minecraft:cyan_carpet"
-    },
-    "m": {
-      "item": "minecraft:magenta_carpet"
-    },
-    "s": {
-      "item": "minecraft:stick"
-    },
-    "y": {
-      "item": "minecraft:yellow_carpet"
-    }
+    "c": "minecraft:cyan_carpet",
+    "m": "minecraft:magenta_carpet",
+    "s": "minecraft:stick",
+    "y": "minecraft:yellow_carpet"
   },
   "pattern": [
     "myc",

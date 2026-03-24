@@ -2,7 +2,7 @@ package net.redchujelly.cluttered.block;
 
 import net.minecraft.core.registries.Registries;
 import net.minecraft.resources.ResourceKey;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 import net.minecraft.world.level.block.*;
 import net.minecraft.world.level.block.grower.TreeGrower;
 import net.minecraft.world.level.block.state.BlockBehaviour;
@@ -89,7 +89,7 @@ public class WoodSetBlocks {
         String featureKey = TREE_FEATURE_KEYS.getOrDefault(name, name);
         ResourceKey<ConfiguredFeature<?, ?>> configuredFeatureKey = ResourceKey.create(
                 Registries.CONFIGURED_FEATURE,
-                ResourceLocation.fromNamespaceAndPath(ClutteredMod.MOD_ID, featureKey));
+                Identifier.fromNamespaceAndPath(ClutteredMod.MOD_ID, featureKey));
         return new TreeGrower(
                 featureKey,
                 Optional.empty(),
@@ -100,6 +100,7 @@ public class WoodSetBlocks {
 
     public static void registerWoodSet(String name) {
         BlockBehaviour.Properties leavesProps = BlockBehaviour.Properties.of()
+                .setId(ModBlocks.key(name + "_leaves"))
                 .mapColor(MapColor.PLANT)
                 .strength(0.2F)
                 .randomTicks()
@@ -111,81 +112,81 @@ public class WoodSetBlocks {
                 .ignitedByLava()
                 .pushReaction(PushReaction.DESTROY);
 
-        ModBlocks.register(name + "_log",
-                new RotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LOG)));
-        ModBlocks.register("stripped_" + name + "_log",
-                new RotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STRIPPED_OAK_LOG)));
+        ModBlocks.registerIfAbsent(name + "_log",
+                () -> new RotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_LOG).setId(ModBlocks.key(name + "_log"))));
+        ModBlocks.registerIfAbsent("stripped_" + name + "_log",
+                () -> new RotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STRIPPED_OAK_LOG).setId(ModBlocks.key("stripped_" + name + "_log"))));
 
-        ModBlocks.register(name + "_wood",
-                new RotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WOOD)));
-        ModBlocks.register("stripped_" + name + "_wood",
-                new RotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STRIPPED_OAK_WOOD)));
+        ModBlocks.registerIfAbsent(name + "_wood",
+                () -> new RotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WOOD).setId(ModBlocks.key(name + "_wood"))));
+        ModBlocks.registerIfAbsent("stripped_" + name + "_wood",
+                () -> new RotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STRIPPED_OAK_WOOD).setId(ModBlocks.key("stripped_" + name + "_wood"))));
 
-        Block planks = ModBlocks.register(name + "_planks",
-                new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS)));
+        Block planks = ModBlocks.registerIfAbsent(name + "_planks",
+                () -> new Block(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PLANKS).setId(ModBlocks.key(name + "_planks"))));
 
-        ModBlocks.register(name + "_stairs",
-                new StairBlock(planks.defaultBlockState(),
-                        BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_STAIRS)));
+        ModBlocks.registerIfAbsent(name + "_stairs",
+                () -> new StairBlock(planks.defaultBlockState(),
+                        BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_STAIRS).setId(ModBlocks.key(name + "_stairs"))));
 
-        ModBlocks.register(name + "_slab",
-                new SlabBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SLAB)));
+        ModBlocks.registerIfAbsent(name + "_slab",
+                () -> new SlabBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SLAB).setId(ModBlocks.key(name + "_slab"))));
 
-        ModBlocks.register(name + "_fence",
-                new FenceBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_FENCE)));
+        ModBlocks.registerIfAbsent(name + "_fence",
+                () -> new FenceBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_FENCE).setId(ModBlocks.key(name + "_fence"))));
 
         WoodType woodType = getOrCreateWoodType(name);
         BlockSetType blockSetType = woodType.setType();
 
-        ModBlocks.register(name + "_fence_gate",
-                new FenceGateBlock(woodType,
-                        BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_FENCE_GATE)));
+        ModBlocks.registerIfAbsent(name + "_fence_gate",
+                () -> new FenceGateBlock(woodType,
+                        BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_FENCE_GATE).setId(ModBlocks.key(name + "_fence_gate"))));
 
-        ModBlocks.register(name + "_door",
-                new DoorBlock(blockSetType,
-                        BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_DOOR)));
+        ModBlocks.registerIfAbsent(name + "_door",
+                () -> new DoorBlock(blockSetType,
+                        BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_DOOR).setId(ModBlocks.key(name + "_door"))));
 
-        ModBlocks.register(name + "_trapdoor",
-                new TrapDoorBlock(blockSetType,
-                        BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_TRAPDOOR)));
+        ModBlocks.registerIfAbsent(name + "_trapdoor",
+                () -> new TrapDoorBlock(blockSetType,
+                        BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_TRAPDOOR).setId(ModBlocks.key(name + "_trapdoor"))));
 
-        ModBlocks.register(name + "_button",
-                new ButtonBlock(blockSetType, 30,
-                        BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_BUTTON)));
+        ModBlocks.registerIfAbsent(name + "_button",
+                () -> new ButtonBlock(blockSetType, 30,
+                        BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_BUTTON).setId(ModBlocks.key(name + "_button"))));
 
-        ModBlocks.register(name + "_pressure_plate",
-                new PressurePlateBlock(blockSetType,
-                        BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PRESSURE_PLATE)));
+        ModBlocks.registerIfAbsent(name + "_pressure_plate",
+                () -> new PressurePlateBlock(blockSetType,
+                        BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_PRESSURE_PLATE).setId(ModBlocks.key(name + "_pressure_plate"))));
 
-        ModBlocks.register(name + "_sign",
-                new ClutteredStandingSignBlock(woodType,
-                        BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SIGN)));
+        ModBlocks.registerIfAbsent(name + "_sign",
+                () -> new ClutteredStandingSignBlock(woodType,
+                        BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SIGN).setId(ModBlocks.key(name + "_sign"))));
 
-        ModBlocks.register(name + "_wall_sign",
-                new ClutteredWallSignBlock(woodType,
-                        BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WALL_SIGN)));
+        ModBlocks.registerIfAbsent(name + "_wall_sign",
+                () -> new ClutteredWallSignBlock(woodType,
+                        BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WALL_SIGN).setId(ModBlocks.key(name + "_wall_sign"))));
 
-        ModBlocks.register(name + "_hanging_sign",
-                new ClutteredCeilingHangingSignBlock(woodType,
-                        BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_HANGING_SIGN)));
+        ModBlocks.registerIfAbsent(name + "_hanging_sign",
+                () -> new ClutteredCeilingHangingSignBlock(woodType,
+                        BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_HANGING_SIGN).setId(ModBlocks.key(name + "_hanging_sign"))));
 
-        ModBlocks.register(name + "_wall_hanging_sign",
-                new ClutteredWallHangingSignBlock(woodType,
-                        BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WALL_HANGING_SIGN)));
+        ModBlocks.registerIfAbsent(name + "_wall_hanging_sign",
+                () -> new ClutteredWallHangingSignBlock(woodType,
+                        BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_WALL_HANGING_SIGN).setId(ModBlocks.key(name + "_wall_hanging_sign"))));
 
-        ModBlocks.register(name + "_leaves",
-                new LeavesBlock(leavesProps));
+        ModBlocks.registerIfAbsent(name + "_leaves",
+                () -> new Block(leavesProps));
 
         if (!NO_SAPLING.contains(name)) {
             boolean isMushroom = name.equals("blue_mushroom") || name.equals("red_mushroom");
             if (isMushroom) {
-                ModBlocks.register(name + "_sapling",
-                        new MushroomSaplingBlock(getTreeGrower(name),
-                                BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SAPLING)));
+                ModBlocks.registerIfAbsent(name + "_sapling",
+                        () -> new MushroomSaplingBlock(getTreeGrower(name),
+                                BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SAPLING).setId(ModBlocks.key(name + "_sapling"))));
             } else {
-                ModBlocks.register(name + "_sapling",
-                        new SaplingBlock(getTreeGrower(name),
-                                BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SAPLING)));
+                ModBlocks.registerIfAbsent(name + "_sapling",
+                        () -> new SaplingBlock(getTreeGrower(name),
+                                BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SAPLING).setId(ModBlocks.key(name + "_sapling"))));
             }
         }
     }

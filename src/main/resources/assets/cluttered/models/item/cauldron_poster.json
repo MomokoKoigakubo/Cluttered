@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "cluttered:block/cauldron_poster"
+    "layer0": "cluttered:block/cauldron_poster",
+    "particle": "cluttered:block/cauldron_poster"
   }
 }

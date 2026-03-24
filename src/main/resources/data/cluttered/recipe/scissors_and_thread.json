@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "minecraft:iron_ingot"
-    },
-    {
-      "item": "minecraft:string"
-    },
-    {
-      "item": "minecraft:string"
-    }
+    "minecraft:iron_ingot",
+    "minecraft:string",
+    "minecraft:string"
   ],
   "result": {
     "id": "cluttered:scissors_and_thread",

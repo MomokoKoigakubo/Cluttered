@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "minecraft:dark_oak_button"
-    },
-    "d": {
-      "item": "minecraft:dark_oak_planks"
-    },
-    "s": {
-      "item": "minecraft:stripped_birch_log"
-    }
+    "b": "minecraft:dark_oak_button",
+    "d": "minecraft:dark_oak_planks",
+    "s": "minecraft:stripped_birch_log"
   },
   "pattern": [
     "ddd",

@@ -1,10 +1,10 @@
 package net.redchujelly.cluttered.client;
 
 import net.fabricmc.api.ClientModInitializer;
-import net.fabricmc.fabric.api.blockrenderlayer.v1.BlockRenderLayerMap;
+import net.fabricmc.fabric.api.client.rendering.v1.BlockRenderLayerMap;
 import net.fabricmc.fabric.api.client.rendering.v1.EntityRendererRegistry;
 import net.minecraft.client.gui.screens.MenuScreens;
-import net.minecraft.client.renderer.RenderType;
+import net.minecraft.client.renderer.chunk.ChunkSectionLayer;
 import net.minecraft.client.renderer.blockentity.BlockEntityRenderers;
 import net.minecraft.client.renderer.blockentity.HangingSignRenderer;
 import net.minecraft.client.renderer.blockentity.SignRenderer;
@@ -30,7 +30,7 @@ public class ClutteredClient implements ClientModInitializer {
         BlockEntityRenderers.register(ModBlockEntities.HANGING_SIGN_BE, HangingSignRenderer::new);
 
         for (Block block : ModBlocks.BLOCKS.values()) {
-            BlockRenderLayerMap.INSTANCE.putBlock(block, RenderType.cutout());
+            BlockRenderLayerMap.putBlock(block, ChunkSectionLayer.CUTOUT);
         }
     }
 }

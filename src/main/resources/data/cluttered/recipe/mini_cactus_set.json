@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "c": {
-      "item": "minecraft:cactus"
-    },
-    "p": {
-      "item": "minecraft:flower_pot"
-    }
+    "c": "minecraft:cactus",
+    "p": "minecraft:flower_pot"
   },
   "pattern": [
     "cc",

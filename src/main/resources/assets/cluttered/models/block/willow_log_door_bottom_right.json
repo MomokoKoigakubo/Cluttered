@@ -2,6 +2,7 @@
   "parent": "minecraft:block/door_bottom_right",
   "textures": {
     "bottom": "cluttered:block/willow_log_door_bottom",
-    "top": "cluttered:block/willow_log_door_top"
+    "top": "cluttered:block/willow_log_door_top",
+    "particle": "cluttered:block/willow_log_door_bottom"
   }
 }

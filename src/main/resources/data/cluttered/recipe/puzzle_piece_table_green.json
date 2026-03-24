@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "f": {
-      "tag": "minecraft:wooden_fences"
-    },
-    "g": {
-      "item": "minecraft:green_dye"
-    },
-    "s": {
-      "tag": "minecraft:wooden_slabs"
-    }
+    "f": "#minecraft:wooden_fences",
+    "g": "minecraft:green_dye",
+    "s": "#minecraft:wooden_slabs"
   },
   "pattern": [
     "gsg",

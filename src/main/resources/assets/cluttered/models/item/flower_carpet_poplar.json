@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "cluttered:block/flower_carpet_poplar"
+    "layer0": "cluttered:block/flower_carpet_poplar",
+    "particle": "cluttered:block/flower_carpet_poplar"
   }
 }

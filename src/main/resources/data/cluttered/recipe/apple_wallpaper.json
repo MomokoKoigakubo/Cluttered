@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "a": {
-      "item": "minecraft:apple"
-    },
-    "p": {
-      "item": "minecraft:paper"
-    },
-    "w": {
-      "tag": "minecraft:planks"
-    }
+    "a": "minecraft:apple",
+    "p": "minecraft:paper",
+    "w": "#minecraft:planks"
   },
   "pattern": [
     "ppp",

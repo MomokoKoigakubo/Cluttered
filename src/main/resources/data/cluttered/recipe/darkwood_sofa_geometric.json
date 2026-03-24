@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "c": {
-      "item": "cluttered:darkwood_chair_geometric"
-    }
+    "c": "cluttered:darkwood_chair_geometric"
   },
   "pattern": [
     "cc"

@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "p": {
-      "item": "cluttered:flowering_crabapple_planks"
-    }
+    "p": "cluttered:flowering_crabapple_planks"
   },
   "pattern": [
     "pp",

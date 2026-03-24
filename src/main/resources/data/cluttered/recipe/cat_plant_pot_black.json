@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "minecraft:black_dye"
-    },
-    "f": {
-      "tag": "minecraft:flowers"
-    },
-    "p": {
-      "item": "minecraft:flower_pot"
-    }
+    "b": "minecraft:black_dye",
+    "f": "#minecraft:flowers",
+    "p": "minecraft:flower_pot"
   },
   "pattern": [
     " f ",

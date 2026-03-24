@@ -1,7 +1,7 @@
 {
   "parent": "minecraft:block/cube_all",
-  "render_type": "minecraft:cutout",
   "textures": {
-    "all": "cluttered:block/greenhouse_window_circle"
+    "all": "cluttered:block/greenhouse_window_circle",
+    "particle": "cluttered:block/greenhouse_window_circle"
   }
 }

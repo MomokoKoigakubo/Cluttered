@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:block/template_glazed_terracotta",
   "textures": {
-    "pattern": "cluttered:block/bifurcating_tiles"
+    "pattern": "cluttered:block/bifurcating_tiles",
+    "particle": "cluttered:block/bifurcating_tiles"
   }
 }

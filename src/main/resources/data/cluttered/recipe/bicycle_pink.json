@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "d": {
-      "item": "minecraft:pink_dye"
-    },
-    "g": {
-      "item": "minecraft:grindstone"
-    },
-    "i": {
-      "item": "minecraft:iron_bars"
-    }
+    "d": "minecraft:pink_dye",
+    "g": "minecraft:grindstone",
+    "i": "minecraft:iron_bars"
   },
   "pattern": [
     "i  ",

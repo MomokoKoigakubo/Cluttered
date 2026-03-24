@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:block/template_fence_gate_wall",
   "textures": {
-    "texture": "cluttered:block/flowering_poplar_planks"
+    "texture": "cluttered:block/flowering_poplar_planks",
+    "particle": "cluttered:block/flowering_poplar_planks"
   }
 }

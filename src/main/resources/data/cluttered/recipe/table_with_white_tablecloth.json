@@ -2,18 +2,10 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "minecraft:blue_carpet"
-    },
-    "c": {
-      "item": "minecraft:white_carpet"
-    },
-    "f": {
-      "item": "minecraft:dark_oak_fence"
-    },
-    "s": {
-      "item": "minecraft:dark_oak_slab"
-    }
+    "b": "minecraft:blue_carpet",
+    "c": "minecraft:white_carpet",
+    "f": "minecraft:dark_oak_fence",
+    "s": "minecraft:dark_oak_slab"
   },
   "pattern": [
     "cbc",

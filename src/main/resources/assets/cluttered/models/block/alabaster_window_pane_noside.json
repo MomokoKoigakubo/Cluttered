@@ -1,7 +1,7 @@
 {
   "parent": "minecraft:block/template_glass_pane_noside",
-  "render_type": "minecraft:cutout",
   "textures": {
-    "pane": "cluttered:block/alabaster_window_divided"
+    "pane": "cluttered:block/alabaster_window_divided",
+    "particle": "cluttered:block/alabaster_window_divided"
   }
 }

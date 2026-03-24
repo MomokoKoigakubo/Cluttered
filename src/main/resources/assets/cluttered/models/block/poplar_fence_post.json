@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:block/fence_post",
   "textures": {
-    "texture": "cluttered:block/poplar_planks"
+    "texture": "cluttered:block/poplar_planks",
+    "particle": "cluttered:block/poplar_planks"
   }
 }

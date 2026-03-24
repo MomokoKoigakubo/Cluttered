@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "l": {
-      "item": "minecraft:redstone_lamp"
-    },
-    "r": {
-      "item": "cluttered:blue_mushroom_cap"
-    },
-    "s": {
-      "tag": "cluttered:blue_mushroom_log"
-    }
+    "l": "minecraft:redstone_lamp",
+    "r": "cluttered:blue_mushroom_cap",
+    "s": "#cluttered:blue_mushroom_log"
   },
   "pattern": [
     "r",

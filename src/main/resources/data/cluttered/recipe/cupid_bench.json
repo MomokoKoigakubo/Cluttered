@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "f": {
-      "item": "cluttered:marble_picket_fence"
-    },
-    "p": {
-      "item": "cluttered:marble_slab"
-    }
+    "f": "cluttered:marble_picket_fence",
+    "p": "cluttered:marble_slab"
   },
   "pattern": [
     "fff",

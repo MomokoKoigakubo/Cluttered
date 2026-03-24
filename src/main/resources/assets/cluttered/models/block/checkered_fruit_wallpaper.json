@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "cluttered:block/checkered_fruit_wallpaper"
+    "all": "cluttered:block/checkered_fruit_wallpaper",
+    "particle": "cluttered:block/checkered_fruit_wallpaper"
   }
 }

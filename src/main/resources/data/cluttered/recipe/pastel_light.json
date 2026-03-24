@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "l": {
-      "item": "minecraft:lantern"
-    },
-    "p": {
-      "item": "minecraft:pink_dye"
-    },
-    "s": {
-      "item": "minecraft:stick"
-    }
+    "l": "minecraft:lantern",
+    "p": "minecraft:pink_dye",
+    "s": "minecraft:stick"
   },
   "pattern": [
     "p",

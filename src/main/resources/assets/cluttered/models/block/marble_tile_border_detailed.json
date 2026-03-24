@@ -2,6 +2,7 @@
   "parent": "minecraft:block/cube_column",
   "textures": {
     "end": "cluttered:block/marble_tile_border_detailed",
-    "side": "cluttered:block/marble_tile_border_detailed"
+    "side": "cluttered:block/marble_tile_border_detailed",
+    "particle": "cluttered:block/marble_tile_border_detailed"
   }
 }

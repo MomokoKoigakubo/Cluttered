@@ -1,7 +1,7 @@
 {
   "parent": "minecraft:block/cross",
-  "render_type": "minecraft:cutout",
   "textures": {
-    "cross": "cluttered:block/willow_vines_end_3"
+    "cross": "cluttered:block/willow_vines_end_3",
+    "particle": "cluttered:block/willow_vines_end_3"
   }
 }

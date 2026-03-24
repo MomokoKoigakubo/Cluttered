@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "f": {
-      "tag": "minecraft:fishes"
-    },
-    "s": {
-      "item": "minecraft:bookshelf"
-    }
+    "f": "#minecraft:fishes",
+    "s": "minecraft:bookshelf"
   },
   "pattern": [
     "fff",

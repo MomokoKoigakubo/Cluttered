@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "c": {
-      "item": "cluttered:cottage_chair"
-    },
-    "p": {
-      "item": "minecraft:phantom_membrane"
-    },
-    "w": {
-      "item": "minecraft:white_carpet"
-    }
+    "c": "cluttered:cottage_chair",
+    "p": "minecraft:phantom_membrane",
+    "w": "minecraft:white_carpet"
   },
   "pattern": [
     " w ",

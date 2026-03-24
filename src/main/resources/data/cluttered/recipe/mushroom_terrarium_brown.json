@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "g": {
-      "item": "minecraft:glass_pane"
-    },
-    "m": {
-      "item": "minecraft:brown_mushroom"
-    },
-    "p": {
-      "item": "minecraft:podzol"
-    }
+    "g": "minecraft:glass_pane",
+    "m": "minecraft:brown_mushroom",
+    "p": "minecraft:podzol"
   },
   "pattern": [
     "ggg",

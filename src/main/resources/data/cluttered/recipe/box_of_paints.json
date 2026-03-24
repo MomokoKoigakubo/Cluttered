@@ -2,21 +2,11 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "minecraft:blue_dye"
-    },
-    "c": {
-      "item": "minecraft:bowl"
-    },
-    "p": {
-      "tag": "minecraft:planks"
-    },
-    "r": {
-      "item": "minecraft:red_dye"
-    },
-    "y": {
-      "item": "minecraft:yellow_dye"
-    }
+    "b": "minecraft:blue_dye",
+    "c": "minecraft:bowl",
+    "p": "#minecraft:planks",
+    "r": "minecraft:red_dye",
+    "y": "minecraft:yellow_dye"
   },
   "pattern": [
     "rby",

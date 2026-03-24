@@ -2,6 +2,7 @@
   "parent": "minecraft:block/cube_column",
   "textures": {
     "end": "cluttered:block/deep_chalcedony_pillar_starry_top",
-    "side": "cluttered:block/deep_chalcedony_pillar_starry_doric"
+    "side": "cluttered:block/deep_chalcedony_pillar_starry_doric",
+    "particle": "cluttered:block/deep_chalcedony_pillar_starry_top"
   }
 }

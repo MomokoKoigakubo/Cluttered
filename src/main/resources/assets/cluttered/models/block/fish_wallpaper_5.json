@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "cluttered:block/fish_wallpaper_5"
+    "all": "cluttered:block/fish_wallpaper_5",
+    "particle": "cluttered:block/fish_wallpaper_5"
   }
 }

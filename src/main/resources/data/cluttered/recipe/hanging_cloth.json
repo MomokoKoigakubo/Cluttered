@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "p": {
-      "item": "minecraft:pink_carpet"
-    },
-    "r": {
-      "item": "minecraft:red_carpet"
-    },
-    "s": {
-      "item": "minecraft:stick"
-    }
+    "p": "minecraft:pink_carpet",
+    "r": "minecraft:red_carpet",
+    "s": "minecraft:stick"
   },
   "pattern": [
     "sss",

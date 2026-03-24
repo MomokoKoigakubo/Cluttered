@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "minecraft:bowl"
-    },
-    {
-      "item": "minecraft:stick"
-    },
-    {
-      "item": "minecraft:iron_ingot"
-    }
+    "minecraft:bowl",
+    "minecraft:stick",
+    "minecraft:iron_ingot"
   ],
   "result": {
     "id": "cluttered:sweetheart_baking_set_bowl",

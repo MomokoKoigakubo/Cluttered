@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "cluttered:block/sycamore_planks"
+    "all": "cluttered:block/sycamore_planks",
+    "particle": "cluttered:block/sycamore_planks"
   }
 }

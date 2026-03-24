@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "g": {
-      "item": "minecraft:oxeye_daisy"
-    },
-    "p": {
-      "tag": "minecraft:planks"
-    },
-    "w": {
-      "item": "minecraft:pink_wool"
-    }
+    "g": "minecraft:oxeye_daisy",
+    "p": "#minecraft:planks",
+    "w": "minecraft:pink_wool"
   },
   "pattern": [
     "www",

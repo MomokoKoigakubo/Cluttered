@@ -67,7 +67,7 @@ public class FurnitureLoader {
             FurnitureDefinition def = GSON.fromJson(reader, FurnitureDefinition.class);
             reader.close();
 
-            Block block = createBlock(def);
+            Block block = createBlock(name, def);
             ModBlocks.register(name, block);
         } catch (Exception e) {
             ClutteredMod.LOGGER.error("Failed to load furniture: {}", name, e);
@@ -97,8 +97,9 @@ public class FurnitureLoader {
         };
     }
 
-    private static Block createBlock(FurnitureDefinition def) {
-        BlockBehaviour.Properties props = BlockBehaviour.Properties.of().noOcclusion();
+    private static Block createBlock(String name, FurnitureDefinition def) {
+        net.minecraft.resources.ResourceKey<Block> key = ModBlocks.key(name);
+        BlockBehaviour.Properties props = BlockBehaviour.Properties.of().setId(key).noOcclusion();
         net.minecraft.world.level.material.MapColor mapColor = parseMapColor(def.getMapColor());
         if (mapColor != null) props = props.mapColor(mapColor);
         VoxelShape shape = def.getShape() != null ? VoxelShapeParser.parse(def.getShape()) : null;
@@ -114,7 +115,7 @@ public class FurnitureLoader {
                 }
             }
             case "storage" -> new StorageBlock(props, shape, def.getStorageRows());
-            case "full_block" -> new FullBlock(BlockBehaviour.Properties.of());
+            case "full_block" -> new FullBlock(BlockBehaviour.Properties.of().setId(key));
             case "multiblock_chair" -> new MultiblockChairBlock(props,
                     def.getMaxPart(), def.getMultiblockShape(),
                     java.util.Map.of(), def.getSeatOffset());
@@ -139,22 +140,22 @@ public class FurnitureLoader {
             case "rubiks_cube" -> new net.redchujelly.cluttered.block.RubiksCubeBlock(props, shape);
             case "garland" -> new net.redchujelly.cluttered.block.GarlandBlock(props, shape);
             case "eye_block" -> new net.redchujelly.cluttered.block.EyeBlock(
-                    BlockBehaviour.Properties.of().randomTicks().noOcclusion());
-            case "door" -> new DoorBlock(BlockSetType.OAK, BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_DOOR));
-            case "slab" -> new SlabBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SLAB));
-            case "stairs" -> new StairBlock(Blocks.OAK_PLANKS.defaultBlockState(), BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_STAIRS));
-            case "stone_slab" -> new SlabBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICK_SLAB));
-            case "stone_stairs" -> new StairBlock(Blocks.STONE_BRICKS.defaultBlockState(), BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICK_STAIRS));
-            case "pane" -> new IronBarsBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.GLASS_PANE));
-            case "fence" -> new FenceBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_FENCE));
-            case "stone_fence" -> new FenceBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.NETHER_BRICK_FENCE));
-            case "fence_gate" -> new FenceGateBlock(WoodType.OAK, BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_FENCE_GATE).noOcclusion());
-            case "stone_fence_gate" -> new FenceGateBlock(WoodType.OAK, BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_FENCE_GATE).noOcclusion());
-            case "pillar" -> new RotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS).noOcclusion());
-            case "carpet" -> new CarpetBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_CARPET));
-            case "lichen" -> new GlowLichenBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.GLOW_LICHEN).noOcclusion());
+                    BlockBehaviour.Properties.of().setId(key).randomTicks().noOcclusion());
+            case "door" -> new DoorBlock(BlockSetType.OAK, BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_DOOR).setId(key));
+            case "slab" -> new SlabBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_SLAB).setId(key));
+            case "stairs" -> new StairBlock(Blocks.OAK_PLANKS.defaultBlockState(), BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_STAIRS).setId(key));
+            case "stone_slab" -> new SlabBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICK_SLAB).setId(key));
+            case "stone_stairs" -> new StairBlock(Blocks.STONE_BRICKS.defaultBlockState(), BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICK_STAIRS).setId(key));
+            case "pane" -> new IronBarsBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.GLASS_PANE).setId(key));
+            case "fence" -> new FenceBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_FENCE).setId(key));
+            case "stone_fence" -> new FenceBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.NETHER_BRICK_FENCE).setId(key));
+            case "fence_gate" -> new FenceGateBlock(WoodType.OAK, BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_FENCE_GATE).setId(key).noOcclusion());
+            case "stone_fence_gate" -> new FenceGateBlock(WoodType.OAK, BlockBehaviour.Properties.ofFullCopy(Blocks.OAK_FENCE_GATE).setId(key).noOcclusion());
+            case "pillar" -> new RotatedPillarBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.STONE_BRICKS).setId(key).noOcclusion());
+            case "carpet" -> new CarpetBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.WHITE_CARPET).setId(key));
+            case "lichen" -> new GlowLichenBlock(BlockBehaviour.Properties.ofFullCopy(Blocks.GLOW_LICHEN).setId(key).noOcclusion());
             case "planter" -> new net.redchujelly.cluttered.block.PlanterBlock(
-                    BlockBehaviour.Properties.ofFullCopy(Blocks.DIRT).noOcclusion(),
+                    BlockBehaviour.Properties.ofFullCopy(Blocks.DIRT).setId(key).noOcclusion(),
                     shape != null ? shape : Block.box(0, 0, 0, 16, 16, 16));
             default -> new FurnitureBlock(props, shape);
         };

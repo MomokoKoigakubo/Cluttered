@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "cluttered:block/gingerbread_bricks"
+    "all": "cluttered:block/gingerbread_bricks",
+    "particle": "cluttered:block/gingerbread_bricks"
   }
 }

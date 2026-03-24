@@ -1,7 +1,7 @@
 {
   "parent": "minecraft:block/template_glass_pane_noside",
-  "render_type": "minecraft:cutout",
   "textures": {
-    "pane": "cluttered:block/flowering_crabapple_window"
+    "pane": "cluttered:block/flowering_crabapple_window",
+    "particle": "cluttered:block/flowering_crabapple_window"
   }
 }

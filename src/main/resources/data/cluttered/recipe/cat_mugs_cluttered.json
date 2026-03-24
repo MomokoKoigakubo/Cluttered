@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "p": {
-      "item": "minecraft:flower_pot"
-    }
+    "p": "minecraft:flower_pot"
   },
   "pattern": [
     "ppp"

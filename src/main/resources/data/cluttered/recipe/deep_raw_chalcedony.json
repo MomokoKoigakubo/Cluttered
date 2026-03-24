@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "a": {
-      "item": "minecraft:amethyst_shard"
-    },
-    "l": {
-      "item": "minecraft:lapis_lazuli"
-    },
-    "q": {
-      "item": "minecraft:quartz"
-    }
+    "a": "minecraft:amethyst_shard",
+    "l": "minecraft:lapis_lazuli",
+    "q": "minecraft:quartz"
   },
   "pattern": [
     "qaq",

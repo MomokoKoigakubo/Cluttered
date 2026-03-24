@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "p": {
-      "tag": "minecraft:planks"
-    },
-    "s": {
-      "tag": "minecraft:wooden_slabs"
-    },
-    "w": {
-      "item": "minecraft:white_wool"
-    }
+    "p": "#minecraft:planks",
+    "s": "#minecraft:wooden_slabs",
+    "w": "minecraft:white_wool"
   },
   "pattern": [
     "sss",

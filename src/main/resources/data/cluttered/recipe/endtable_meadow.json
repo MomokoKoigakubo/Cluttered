@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "minecraft:lime_dye"
-    },
-    {
-      "item": "cluttered:endtable_wood"
-    }
+    "minecraft:lime_dye",
+    "cluttered:endtable_wood"
   ],
   "result": {
     "id": "cluttered:endtable_meadow",

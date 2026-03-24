@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "p": {
-      "item": "cluttered:flowering_crabapple_planks"
-    },
-    "s": {
-      "item": "minecraft:stick"
-    }
+    "p": "cluttered:flowering_crabapple_planks",
+    "s": "minecraft:stick"
   },
   "pattern": [
     "sps",

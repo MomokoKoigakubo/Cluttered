@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "cluttered:item/art_nouveau_door"
+    "layer0": "cluttered:item/art_nouveau_door",
+    "particle": "cluttered:item/art_nouveau_door"
   }
 }

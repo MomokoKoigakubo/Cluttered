@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "cluttered:fluorescent_maple_planks"
-    }
+    "cluttered:fluorescent_maple_planks"
   ],
   "result": {
     "id": "cluttered:fluorescent_maple_button",

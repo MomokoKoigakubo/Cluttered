@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "cluttered:block/marble_chiseled_block"
+    "all": "cluttered:block/marble_chiseled_block",
+    "particle": "cluttered:block/marble_chiseled_block"
   }
 }

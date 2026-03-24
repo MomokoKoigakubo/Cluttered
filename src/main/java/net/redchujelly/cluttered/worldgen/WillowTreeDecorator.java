@@ -3,7 +3,8 @@ package net.redchujelly.cluttered.worldgen;
 import com.mojang.serialization.MapCodec;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.registries.BuiltInRegistries;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.core.Registry;
+import net.minecraft.resources.Identifier;
 import net.minecraft.util.RandomSource;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.state.BlockState;
@@ -35,7 +36,7 @@ public class WillowTreeDecorator extends TreeDecorator {
     @Override
     public void place(Context pContext) {
         RandomSource randomsource = pContext.random();
-        Block willowVines = BuiltInRegistries.BLOCK.get(ResourceLocation.fromNamespaceAndPath("cluttered", "willow_vines"));
+        Block willowVines = BuiltInRegistries.BLOCK.getValue(Identifier.fromNamespaceAndPath("cluttered", "willow_vines"));
 
         for (BlockPos leafPos : pContext.leaves()){
             if (pContext.isAir(leafPos.below())){

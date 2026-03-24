@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "a": {
-      "item": "minecraft:calcite"
-    },
-    "q": {
-      "item": "minecraft:quartz"
-    }
+    "a": "minecraft:calcite",
+    "q": "minecraft:quartz"
   },
   "pattern": [
     "qaq",

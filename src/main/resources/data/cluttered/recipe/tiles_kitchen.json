@@ -2,18 +2,10 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "a": {
-      "item": "minecraft:apple"
-    },
-    "f": {
-      "tag": "minecraft:small_flowers"
-    },
-    "s": {
-      "tag": "minecraft:saplings"
-    },
-    "t": {
-      "item": "minecraft:terracotta"
-    }
+    "a": "minecraft:apple",
+    "f": "#minecraft:small_flowers",
+    "s": "#minecraft:saplings",
+    "t": "minecraft:terracotta"
   },
   "pattern": [
     "ttt",

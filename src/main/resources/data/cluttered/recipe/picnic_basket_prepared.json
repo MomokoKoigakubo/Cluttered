@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "minecraft:apple"
-    },
-    {
-      "item": "minecraft:bread"
-    },
-    {
-      "item": "cluttered:picnic_basket"
-    }
+    "minecraft:apple",
+    "minecraft:bread",
+    "cluttered:picnic_basket"
   ],
   "result": {
     "id": "cluttered:picnic_basket_prepared",

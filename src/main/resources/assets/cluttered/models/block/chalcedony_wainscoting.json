@@ -1,1 +1,7 @@
-{"parent": "minecraft:block/cube_all", "textures": {"all": "cluttered:block/chalcedony_wainscoting"}}
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "cluttered:block/chalcedony_wainscoting",
+    "particle": "cluttered:block/chalcedony_wainscoting"
+  }
+}

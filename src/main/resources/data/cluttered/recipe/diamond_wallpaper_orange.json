@@ -2,18 +2,10 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "o": {
-      "item": "minecraft:orange_dye"
-    },
-    "p": {
-      "item": "minecraft:paper"
-    },
-    "s": {
-      "item": "minecraft:stick"
-    },
-    "w": {
-      "tag": "minecraft:planks"
-    }
+    "o": "minecraft:orange_dye",
+    "p": "minecraft:paper",
+    "s": "minecraft:stick",
+    "w": "#minecraft:planks"
   },
   "pattern": [
     "psp",

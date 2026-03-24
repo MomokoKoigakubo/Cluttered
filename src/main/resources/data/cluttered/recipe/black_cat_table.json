@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "p": {
-      "item": "cluttered:willow_planks"
-    },
-    "t": {
-      "item": "cluttered:subway_tiles_purple"
-    }
+    "p": "cluttered:willow_planks",
+    "t": "cluttered:subway_tiles_purple"
   },
   "pattern": [
     "ttt",

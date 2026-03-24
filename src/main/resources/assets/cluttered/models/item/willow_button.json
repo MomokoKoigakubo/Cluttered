@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:block/button_inventory",
   "textures": {
-    "texture": "cluttered:block/willow_planks"
+    "texture": "cluttered:block/willow_planks",
+    "particle": "cluttered:block/willow_planks"
   }
 }

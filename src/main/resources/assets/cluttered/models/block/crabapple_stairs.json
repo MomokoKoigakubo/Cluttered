@@ -3,6 +3,7 @@
   "textures": {
     "bottom": "cluttered:block/crabapple_planks",
     "side": "cluttered:block/crabapple_planks",
-    "top": "cluttered:block/crabapple_planks"
+    "top": "cluttered:block/crabapple_planks",
+    "particle": "cluttered:block/crabapple_planks"
   }
 }

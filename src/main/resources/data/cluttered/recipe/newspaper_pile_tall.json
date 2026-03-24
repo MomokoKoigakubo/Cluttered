@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "p": {
-      "item": "cluttered:newspaper_pile_short"
-    }
+    "p": "cluttered:newspaper_pile_short"
   },
   "pattern": [
     "p",

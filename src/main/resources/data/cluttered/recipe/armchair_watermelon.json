@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "g": {
-      "item": "minecraft:pink_tulip"
-    },
-    "p": {
-      "tag": "minecraft:planks"
-    },
-    "w": {
-      "item": "minecraft:lime_wool"
-    }
+    "g": "minecraft:pink_tulip",
+    "p": "#minecraft:planks",
+    "w": "minecraft:lime_wool"
   },
   "pattern": [
     "www",

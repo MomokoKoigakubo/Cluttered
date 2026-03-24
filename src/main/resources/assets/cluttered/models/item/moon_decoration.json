@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "cluttered:block/moon_decoration"
+    "layer0": "cluttered:block/moon_decoration",
+    "particle": "cluttered:block/moon_decoration"
   }
 }

@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "c": {
-      "item": "minecraft:chest"
-    },
-    "p": {
-      "item": "minecraft:jungle_planks"
-    },
-    "t": {
-      "item": "cluttered:marble_subway_tiles"
-    }
+    "c": "minecraft:chest",
+    "p": "minecraft:jungle_planks",
+    "t": "cluttered:marble_subway_tiles"
   },
   "pattern": [
     "ttt",

@@ -2,27 +2,13 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "minecraft:blue_carpet"
-    },
-    "g": {
-      "item": "minecraft:green_carpet"
-    },
-    "o": {
-      "item": "minecraft:orange_carpet"
-    },
-    "p": {
-      "item": "minecraft:purple_carpet"
-    },
-    "r": {
-      "item": "minecraft:red_carpet"
-    },
-    "s": {
-      "item": "minecraft:stick"
-    },
-    "y": {
-      "item": "minecraft:yellow_carpet"
-    }
+    "b": "minecraft:blue_carpet",
+    "g": "minecraft:green_carpet",
+    "o": "minecraft:orange_carpet",
+    "p": "minecraft:purple_carpet",
+    "r": "minecraft:red_carpet",
+    "s": "minecraft:stick",
+    "y": "minecraft:yellow_carpet"
   },
   "pattern": [
     "ryp",

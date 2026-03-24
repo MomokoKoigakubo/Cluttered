@@ -1,6 +1,7 @@
 {
-    "parent": "minecraft:block/carpet",
-    "textures": {
-        "wool": "cluttered:block/flower_carpet_willow"
-    }
+  "parent": "minecraft:block/carpet",
+  "textures": {
+    "wool": "cluttered:block/flower_carpet_willow",
+    "particle": "cluttered:block/flower_carpet_willow"
+  }
 }

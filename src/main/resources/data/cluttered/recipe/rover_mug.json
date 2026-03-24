@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "c": {
-      "item": "minecraft:flower_pot"
-    },
-    "p": {
-      "item": "minecraft:blue_dye"
-    }
+    "c": "minecraft:flower_pot",
+    "p": "minecraft:blue_dye"
   },
   "pattern": [
     "p p",

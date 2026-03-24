@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "p": {
-      "item": "cluttered:flowering_poplar_leaves"
-    }
+    "p": "cluttered:flowering_poplar_leaves"
   },
   "pattern": [
     "pp"

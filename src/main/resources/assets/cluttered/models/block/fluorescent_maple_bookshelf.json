@@ -2,6 +2,7 @@
   "parent": "minecraft:block/cube_column",
   "textures": {
     "end": "cluttered:block/fluorescent_maple_planks",
-    "side": "cluttered:block/fluorescent_maple_bookshelf"
+    "side": "cluttered:block/fluorescent_maple_bookshelf",
+    "particle": "cluttered:block/fluorescent_maple_planks"
   }
 }

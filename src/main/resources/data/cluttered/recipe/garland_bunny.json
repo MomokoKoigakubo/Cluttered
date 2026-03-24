@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "p": {
-      "item": "minecraft:paper"
-    },
-    "s": {
-      "item": "minecraft:string"
-    },
-    "w": {
-      "item": "minecraft:white_dye"
-    }
+    "p": "minecraft:paper",
+    "s": "minecraft:string",
+    "w": "minecraft:white_dye"
   },
   "pattern": [
     "sss",

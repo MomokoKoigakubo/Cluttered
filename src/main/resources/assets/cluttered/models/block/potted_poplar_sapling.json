@@ -1,8 +1,8 @@
 {
   "parent": "minecraft:block/flower_pot_cross",
   "ambientocclusion": false,
-  "render_type": "minecraft:cutout",
   "textures": {
-    "plant": "cluttered:block/poplar_sapling"
+    "plant": "cluttered:block/poplar_sapling",
+    "particle": "cluttered:block/poplar_sapling"
   }
 }

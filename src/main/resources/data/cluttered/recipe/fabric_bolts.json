@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "minecraft:blue_wool"
-    },
-    "g": {
-      "item": "minecraft:green_wool"
-    },
-    "p": {
-      "item": "minecraft:purple_wool"
-    }
+    "b": "minecraft:blue_wool",
+    "g": "minecraft:green_wool",
+    "p": "minecraft:purple_wool"
   },
   "pattern": [
     " g ",

@@ -2,6 +2,7 @@
   "parent": "minecraft:item/generated",
   "render_type": "minecraft:cutout",
   "textures": {
-    "layer0": "cluttered:block/fly_agaric"
+    "layer0": "cluttered:block/fly_agaric",
+    "particle": "cluttered:block/fly_agaric"
   }
 }

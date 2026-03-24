@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "cluttered:red_mushroom_planks"
-    }
+    "cluttered:red_mushroom_planks"
   ],
   "result": {
     "id": "cluttered:red_mushroom_button",

@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:block/template_fence_gate_wall_open",
   "textures": {
-    "texture": "cluttered:block/fluorescent_maple_planks"
+    "texture": "cluttered:block/fluorescent_maple_planks",
+    "particle": "cluttered:block/fluorescent_maple_planks"
   }
 }

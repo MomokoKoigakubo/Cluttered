@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "minecraft:purple_dye"
-    },
-    "j": {
-      "item": "minecraft:jukebox"
-    },
-    "p": {
-      "tag": "minecraft:planks"
-    }
+    "b": "minecraft:purple_dye",
+    "j": "minecraft:jukebox",
+    "p": "#minecraft:planks"
   },
   "pattern": [
     "pjp",

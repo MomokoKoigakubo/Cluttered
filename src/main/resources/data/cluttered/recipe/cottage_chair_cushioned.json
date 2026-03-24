@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "c": {
-      "item": "cluttered:cottage_chair"
-    },
-    "p": {
-      "item": "minecraft:pink_carpet"
-    }
+    "c": "cluttered:cottage_chair",
+    "p": "minecraft:pink_carpet"
   },
   "pattern": [
     "p",

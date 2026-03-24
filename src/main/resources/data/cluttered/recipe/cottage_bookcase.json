@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "minecraft:birch_planks"
-    },
-    "c": {
-      "item": "minecraft:chest"
-    },
-    "s": {
-      "item": "minecraft:bookshelf"
-    }
+    "b": "minecraft:birch_planks",
+    "c": "minecraft:chest",
+    "s": "minecraft:bookshelf"
   },
   "pattern": [
     "bsb",

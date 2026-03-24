@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "p": {
-      "item": "cluttered:fluorescent_maple_planks"
-    },
-    "s": {
-      "item": "minecraft:stick"
-    }
+    "p": "cluttered:fluorescent_maple_planks",
+    "s": "minecraft:stick"
   },
   "pattern": [
     "sps",

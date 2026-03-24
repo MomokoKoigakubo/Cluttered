@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:block/template_glazed_terracotta",
   "textures": {
-    "pattern": "cluttered:block/hannish_tile"
+    "pattern": "cluttered:block/hannish_tile",
+    "particle": "cluttered:block/hannish_tile"
   }
 }

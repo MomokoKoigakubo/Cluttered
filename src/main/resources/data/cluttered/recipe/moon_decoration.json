@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "g": {
-      "item": "minecraft:glowstone_dust"
-    }
+    "g": "minecraft:glowstone_dust"
   },
   "pattern": [
     " gg",

@@ -2,18 +2,10 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "cluttered:pastry_plate"
-    },
-    {
-      "item": "minecraft:sugar"
-    },
-    {
-      "item": "minecraft:blue_dye"
-    },
-    {
-      "item": "minecraft:sweet_berries"
-    }
+    "cluttered:pastry_plate",
+    "minecraft:sugar",
+    "minecraft:blue_dye",
+    "minecraft:sweet_berries"
   ],
   "result": {
     "id": "cluttered:blueberry_muffin",

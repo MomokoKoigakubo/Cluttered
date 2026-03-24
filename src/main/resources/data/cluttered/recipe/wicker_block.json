@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "s": {
-      "item": "minecraft:stick"
-    },
-    "y": {
-      "item": "minecraft:string"
-    }
+    "s": "minecraft:stick",
+    "y": "minecraft:string"
   },
   "pattern": [
     "sys",

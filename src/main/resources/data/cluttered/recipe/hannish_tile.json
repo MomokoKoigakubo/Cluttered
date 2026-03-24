@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "b": {
-      "item": "minecraft:yellow_dye"
-    },
-    "t": {
-      "item": "minecraft:purple_terracotta"
-    }
+    "b": "minecraft:yellow_dye",
+    "t": "minecraft:purple_terracotta"
   },
   "pattern": [
     "tt",

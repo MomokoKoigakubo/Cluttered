@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "l": {
-      "item": "cluttered:sycamore_log"
-    }
+    "l": "cluttered:sycamore_log"
   },
   "pattern": [
     "ll",

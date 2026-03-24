@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "tag": "minecraft:flowers"
-    },
-    {
-      "item": "cluttered:bicycle_yellow"
-    }
+    "#minecraft:flowers",
+    "cluttered:bicycle_yellow"
   ],
   "result": {
     "id": "cluttered:bicycle_with_flowers_yellow",

@@ -1,7 +1,7 @@
 {
   "parent": "minecraft:block/cube_all",
-  "render_type": "minecraft:translucent",
   "textures": {
-    "all": "cluttered:block/black_cat_window"
+    "all": "cluttered:block/black_cat_window",
+    "particle": "cluttered:block/black_cat_window"
   }
 }

@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "g": {
-      "item": "cluttered:sycamore_window"
-    }
+    "g": "cluttered:sycamore_window"
   },
   "pattern": [
     "ggg",

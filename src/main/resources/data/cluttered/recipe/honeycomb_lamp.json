@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "h": {
-      "item": "minecraft:honeycomb_block"
-    },
-    "l": {
-      "item": "minecraft:redstone_lamp"
-    },
-    "m": {
-      "item": "minecraft:moss_carpet"
-    }
+    "h": "minecraft:honeycomb_block",
+    "l": "minecraft:redstone_lamp",
+    "m": "minecraft:moss_carpet"
   },
   "pattern": [
     "h",

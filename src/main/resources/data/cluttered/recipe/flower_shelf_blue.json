@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "d": {
-      "item": "minecraft:light_blue_dye"
-    },
-    "p": {
-      "tag": "minecraft:planks"
-    },
-    "s": {
-      "tag": "minecraft:wooden_slabs"
-    }
+    "d": "minecraft:light_blue_dye",
+    "p": "#minecraft:planks",
+    "s": "#minecraft:wooden_slabs"
   },
   "pattern": [
     "dpd",

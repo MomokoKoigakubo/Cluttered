@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "b": {
-      "item": "minecraft:book"
-    },
-    "p": {
-      "item": "minecraft:pumpkin"
-    }
+    "b": "minecraft:book",
+    "p": "minecraft:pumpkin"
   },
   "pattern": [
     "ppp",

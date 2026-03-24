@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "d": {
-      "item": "minecraft:brown_dye"
-    },
-    "s": {
-      "tag": "minecraft:wooden_slabs"
-    },
-    "w": {
-      "tag": "minecraft:planks"
-    }
+    "d": "minecraft:brown_dye",
+    "s": "#minecraft:wooden_slabs",
+    "w": "#minecraft:planks"
   },
   "pattern": [
     "sds",

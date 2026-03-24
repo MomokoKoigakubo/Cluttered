@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "c": {
-      "item": "minecraft:flower_pot"
-    },
-    "p": {
-      "tag": "minecraft:wooden_slabs"
-    },
-    "s": {
-      "item": "minecraft:string"
-    }
+    "c": "minecraft:flower_pot",
+    "p": "#minecraft:wooden_slabs",
+    "s": "minecraft:string"
   },
   "pattern": [
     "sps",

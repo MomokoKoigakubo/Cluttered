@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "g": {
-      "item": "minecraft:green_dye"
-    },
-    "q": {
-      "item": "minecraft:quartz"
-    }
+    "g": "minecraft:green_dye",
+    "q": "minecraft:quartz"
   },
   "pattern": [
     "qqq",

@@ -2,7 +2,8 @@ package net.redchujelly.cluttered.screen;
 
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.core.Registry;
+import net.minecraft.resources.Identifier;
 import net.minecraft.world.flag.FeatureFlags;
 import net.minecraft.world.inventory.MenuType;
 import net.redchujelly.cluttered.ClutteredMod;
@@ -26,7 +27,7 @@ public class ModScreenHandlers {
     private static MenuType<StorageScreenHandler> register(String name, int rows) {
         return Registry.register(
             BuiltInRegistries.MENU,
-            ResourceLocation.fromNamespaceAndPath(ClutteredMod.MOD_ID, name),
+            Identifier.fromNamespaceAndPath(ClutteredMod.MOD_ID, name),
             new MenuType<>((syncId, inv) -> new StorageScreenHandler(
                 getMenuType(rows), syncId, inv,
                 new net.minecraft.world.SimpleContainer(rows * 9), rows

@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "minecraft:bowl"
-    },
-    "i": {
-      "item": "minecraft:iron_ingot"
-    }
+    "b": "minecraft:bowl",
+    "i": "minecraft:iron_ingot"
   },
   "pattern": [
     "  i",

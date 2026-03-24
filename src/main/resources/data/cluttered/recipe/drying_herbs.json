@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "f": {
-      "item": "minecraft:fern"
-    },
-    "g": {
-      "item": "minecraft:short_grass"
-    },
-    "s": {
-      "item": "minecraft:stick"
-    }
+    "f": "minecraft:fern",
+    "g": "minecraft:short_grass",
+    "s": "minecraft:stick"
   },
   "pattern": [
     "sss",

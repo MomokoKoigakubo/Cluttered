@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "g": {
-      "item": "minecraft:cyan_bed"
-    },
-    "o": {
-      "item": "minecraft:orange_bed"
-    },
-    "s": {
-      "item": "minecraft:spruce_log"
-    }
+    "g": "minecraft:cyan_bed",
+    "o": "minecraft:orange_bed",
+    "s": "minecraft:spruce_log"
   },
   "pattern": [
     "ss",

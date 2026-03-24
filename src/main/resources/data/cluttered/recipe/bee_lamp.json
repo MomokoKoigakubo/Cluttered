@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "minecraft:honeycomb"
-    },
-    "l": {
-      "item": "minecraft:redstone_lamp"
-    }
+    "b": "minecraft:honeycomb",
+    "l": "minecraft:redstone_lamp"
   },
   "pattern": [
     "blb"

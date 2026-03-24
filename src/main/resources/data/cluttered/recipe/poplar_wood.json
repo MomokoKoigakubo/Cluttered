@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "l": {
-      "item": "cluttered:poplar_log"
-    }
+    "l": "cluttered:poplar_log"
   },
   "pattern": [
     "ll",

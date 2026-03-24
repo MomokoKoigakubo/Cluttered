@@ -48,10 +48,10 @@ public class RubiksCubeBlock extends FurnitureBlock {
     @Override
     protected InteractionResult useWithoutItem(BlockState state, Level level, BlockPos pos,
                                                 Player player, BlockHitResult hit) {
-        if (!level.isClientSide) {
+        if (!level.isClientSide()) {
             level.setBlock(pos, state.setValue(SOLVED, !state.getValue(SOLVED)), 2);
             level.playSound(null, pos, SoundEvents.ARMOR_STAND_BREAK, SoundSource.BLOCKS);
         }
-        return InteractionResult.sidedSuccess(level.isClientSide);
+        return InteractionResult.SUCCESS;
     }
 }

@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "p": {
-      "item": "cluttered:chalcedony_polished"
-    }
+    "p": "cluttered:chalcedony_polished"
   },
   "pattern": [
     "pp",

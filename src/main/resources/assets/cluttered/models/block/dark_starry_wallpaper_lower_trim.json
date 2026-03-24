@@ -2,6 +2,7 @@
   "parent": "minecraft:block/cube_column",
   "textures": {
     "end": "cluttered:block/dark_starry_wallpaper",
-    "side": "cluttered:block/dark_starry_wallpaper_lower_trim"
+    "side": "cluttered:block/dark_starry_wallpaper_lower_trim",
+    "particle": "cluttered:block/dark_starry_wallpaper"
   }
 }

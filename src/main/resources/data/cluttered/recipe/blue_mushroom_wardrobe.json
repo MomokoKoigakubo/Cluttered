@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "c": {
-      "item": "minecraft:chest"
-    },
-    "p": {
-      "tag": "cluttered:blue_mushroom_log"
-    },
-    "r": {
-      "item": "cluttered:blue_mushroom_cap"
-    }
+    "c": "minecraft:chest",
+    "p": "#cluttered:blue_mushroom_log",
+    "r": "cluttered:blue_mushroom_cap"
   },
   "pattern": [
     "rcr",

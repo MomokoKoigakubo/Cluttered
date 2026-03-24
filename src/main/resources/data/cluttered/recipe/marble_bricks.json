@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "p": {
-      "item": "cluttered:marble_polished"
-    }
+    "p": "cluttered:marble_polished"
   },
   "pattern": [
     "pp",

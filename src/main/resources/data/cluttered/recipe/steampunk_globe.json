@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "c": {
-      "item": "minecraft:copper_ingot"
-    },
-    "m": {
-      "item": "cluttered:antique_map"
-    },
-    "s": {
-      "item": "minecraft:stick"
-    }
+    "c": "minecraft:copper_ingot",
+    "m": "cluttered:antique_map",
+    "s": "minecraft:stick"
   },
   "pattern": [
     " c ",

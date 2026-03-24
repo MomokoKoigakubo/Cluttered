@@ -2,21 +2,11 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "a": {
-      "item": "minecraft:apple"
-    },
-    "b": {
-      "item": "minecraft:sweet_berries"
-    },
-    "m": {
-      "item": "minecraft:melon_slice"
-    },
-    "p": {
-      "item": "minecraft:paper"
-    },
-    "w": {
-      "tag": "minecraft:planks"
-    }
+    "a": "minecraft:apple",
+    "b": "minecraft:sweet_berries",
+    "m": "minecraft:melon_slice",
+    "p": "minecraft:paper",
+    "w": "#minecraft:planks"
   },
   "pattern": [
     "apm",

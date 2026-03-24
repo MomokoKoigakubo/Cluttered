@@ -3,6 +3,7 @@ package net.redchujelly.cluttered.block;
 import com.mojang.serialization.MapCodec;
 import net.minecraft.core.BlockPos;
 import net.minecraft.world.InteractionResult;
+import net.minecraft.server.level.ServerLevel;
 import net.minecraft.world.entity.Entity;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.Level;
@@ -41,25 +42,23 @@ public class ChairBlock extends FurnitureBlock {
     protected InteractionResult useWithoutItem(BlockState state, Level level, BlockPos pos,
                                                Player player, BlockHitResult hit) {
         if (!state.getValue(OCCUPIED) && !player.isShiftKeyDown()) {
-            if (!level.isClientSide) {
+            if (!level.isClientSide()) {
                 level.setBlock(pos, state.setValue(OCCUPIED, true), 2);
                 ChairEntity seat = new ChairEntity(ModEntities.CHAIR_ENTITY, level, pos);
                 seat.setPos(pos.getX() + 0.5, pos.getY() - 1 + seatOffset, pos.getZ() + 0.5);
                 level.addFreshEntity(seat);
                 player.startRiding(seat);
             }
-            return InteractionResult.SUCCESS;
+            return InteractionResult.SUCCESS.withoutItem();
         }
         return InteractionResult.PASS;
     }
 
     @Override
-    public void onRemove(BlockState state, Level level, BlockPos pos,
-                         BlockState newState, boolean movedByPiston) {
-        super.onRemove(state, level, pos, newState, movedByPiston);
+    protected void affectNeighborsAfterRemoval(BlockState state, ServerLevel level, BlockPos pos, boolean movedByPiston) {
         List<ChairEntity> chairs = level.getEntitiesOfClass(ChairEntity.class, new AABB(pos));
         for (ChairEntity chair : chairs) {
-            chair.kill();
+            chair.kill(level);
         }
     }
 

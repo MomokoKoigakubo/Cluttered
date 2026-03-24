@@ -1,1 +1,7 @@
-{"parent": "minecraft:block/cube_all", "textures": {"all": "cluttered:block/small_diamond_tiles_top_marble"}}
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "cluttered:block/small_diamond_tiles_top_marble",
+    "particle": "cluttered:block/small_diamond_tiles_top_marble"
+  }
+}

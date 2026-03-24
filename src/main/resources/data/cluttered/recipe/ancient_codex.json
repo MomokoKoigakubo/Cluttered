@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "l": {
-      "item": "minecraft:lectern"
-    },
-    "p": {
-      "tag": "minecraft:wooden_slabs"
-    },
-    "s": {
-      "item": "minecraft:stick"
-    }
+    "l": "minecraft:lectern",
+    "p": "#minecraft:wooden_slabs",
+    "s": "minecraft:stick"
   },
   "pattern": [
     " l ",

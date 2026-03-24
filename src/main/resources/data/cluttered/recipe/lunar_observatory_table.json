@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "f": {
-      "item": "minecraft:spruce_fence"
-    },
-    "o": {
-      "item": "minecraft:oak_slab"
-    },
-    "s": {
-      "item": "minecraft:spruce_planks"
-    }
+    "f": "minecraft:spruce_fence",
+    "o": "minecraft:oak_slab",
+    "s": "minecraft:spruce_planks"
   },
   "pattern": [
     "sos",

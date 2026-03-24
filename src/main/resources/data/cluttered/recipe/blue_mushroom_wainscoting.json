@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "b": {
-      "item": "cluttered:blue_mushroom_slab"
-    },
-    "p": {
-      "item": "cluttered:blue_mushroom_planks"
-    }
+    "b": "cluttered:blue_mushroom_slab",
+    "p": "cluttered:blue_mushroom_planks"
   },
   "pattern": [
     "bbb",

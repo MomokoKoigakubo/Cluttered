@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "f": {
-      "item": "minecraft:spruce_fence"
-    },
-    "r": {
-      "item": "minecraft:red_carpet"
-    },
-    "s": {
-      "item": "minecraft:spruce_slab"
-    }
+    "f": "minecraft:spruce_fence",
+    "r": "minecraft:red_carpet",
+    "s": "minecraft:spruce_slab"
   },
   "pattern": [
     "rrr",

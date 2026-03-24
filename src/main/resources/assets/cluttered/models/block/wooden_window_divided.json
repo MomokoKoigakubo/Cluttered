@@ -1,7 +1,7 @@
 {
   "parent": "minecraft:block/cube_all",
-  "render_type": "minecraft:cutout",
   "textures": {
-    "all": "cluttered:block/wooden_window_divided"
+    "all": "cluttered:block/wooden_window_divided",
+    "particle": "cluttered:block/wooden_window_divided"
   }
 }

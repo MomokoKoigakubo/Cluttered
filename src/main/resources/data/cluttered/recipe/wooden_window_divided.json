@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "g": {
-      "item": "minecraft:glass"
-    },
-    "s": {
-      "item": "minecraft:stick"
-    }
+    "g": "minecraft:glass",
+    "s": "minecraft:stick"
   },
   "pattern": [
     "sss",

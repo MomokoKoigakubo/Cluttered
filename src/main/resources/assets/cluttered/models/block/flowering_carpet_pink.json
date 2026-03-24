@@ -1,1 +1,7 @@
-{"parent": "minecraft:block/cube_all", "textures": {"all": "cluttered:block/flowering_carpet_pink"}}
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "cluttered:block/flowering_carpet_pink",
+    "particle": "cluttered:block/flowering_carpet_pink"
+  }
+}

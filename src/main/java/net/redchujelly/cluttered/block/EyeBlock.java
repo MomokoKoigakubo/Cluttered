@@ -57,7 +57,7 @@ public class EyeBlock extends Block {
 
     @Override
     public void randomTick(BlockState state, ServerLevel level, BlockPos pos, RandomSource random) {
-        if (!level.isClientSide) {
+        if (!level.isClientSide()) {
             float r = random.nextFloat();
             if (r < 0.08f) {
                 level.scheduleTick(pos, this, 0);
@@ -74,9 +74,4 @@ public class EyeBlock extends Block {
         builder.add(LOOKING_LEFT, BLINK_FRAME);
     }
 
-    @Override
-    public void appendHoverText(ItemStack stack, Item.TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-        tooltip.add(Component.translatable("cluttered.eye_block.tooltip")
-                .withStyle(net.minecraft.ChatFormatting.GRAY));
-    }
 }

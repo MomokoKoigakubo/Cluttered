@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "minecraft:blue_carpet"
-    },
-    "i": {
-      "item": "cluttered:wicker_block"
-    },
-    "w": {
-      "item": "minecraft:white_carpet"
-    }
+    "b": "minecraft:blue_carpet",
+    "i": "cluttered:wicker_block",
+    "w": "minecraft:white_carpet"
   },
   "pattern": [
     "b b",

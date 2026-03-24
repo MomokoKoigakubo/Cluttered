@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "minecraft:book"
-    },
-    "f": {
-      "item": "minecraft:feather"
-    },
-    "p": {
-      "tag": "minecraft:planks"
-    }
+    "b": "minecraft:book",
+    "f": "minecraft:feather",
+    "p": "#minecraft:planks"
   },
   "pattern": [
     "ppp",

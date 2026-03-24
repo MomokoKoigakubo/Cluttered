@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "tag": "minecraft:wooden_buttons"
-    },
-    "p": {
-      "tag": "minecraft:planks"
-    },
-    "s": {
-      "item": "minecraft:stick"
-    }
+    "b": "#minecraft:wooden_buttons",
+    "p": "#minecraft:planks",
+    "s": "minecraft:stick"
   },
   "pattern": [
     " b ",

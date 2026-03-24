@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "c": {
-      "item": "minecraft:copper_ingot"
-    },
-    "p": {
-      "item": "minecraft:heart_of_the_sea"
-    }
+    "c": "minecraft:copper_ingot",
+    "p": "minecraft:heart_of_the_sea"
   },
   "pattern": [
     " p ",

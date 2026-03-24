@@ -2,21 +2,11 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "d": {
-      "item": "minecraft:lime_dye"
-    },
-    "g": {
-      "item": "minecraft:glass_pane"
-    },
-    "l": {
-      "item": "minecraft:glowstone_dust"
-    },
-    "m": {
-      "item": "minecraft:red_mushroom"
-    },
-    "p": {
-      "item": "minecraft:podzol"
-    }
+    "d": "minecraft:lime_dye",
+    "g": "minecraft:glass_pane",
+    "l": "minecraft:glowstone_dust",
+    "m": "minecraft:red_mushroom",
+    "p": "minecraft:podzol"
   },
   "pattern": [
     "gdg",

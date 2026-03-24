@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "c": {
-      "item": "minecraft:chest"
-    },
-    "n": {
-      "item": "minecraft:paper"
-    },
-    "p": {
-      "tag": "minecraft:planks"
-    }
+    "c": "minecraft:chest",
+    "n": "minecraft:paper",
+    "p": "#minecraft:planks"
   },
   "pattern": [
     "ppp",

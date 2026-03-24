@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "b": {
-      "item": "cluttered:black_cat_window"
-    }
+    "b": "cluttered:black_cat_window"
   },
   "pattern": [
     "bbb",

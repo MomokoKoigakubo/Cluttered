@@ -2,18 +2,10 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "minecraft:bookshelf"
-    },
-    "c": {
-      "item": "minecraft:orange_carpet"
-    },
-    "s": {
-      "item": "minecraft:spruce_slab"
-    },
-    "t": {
-      "item": "minecraft:cyan_carpet"
-    }
+    "b": "minecraft:bookshelf",
+    "c": "minecraft:orange_carpet",
+    "s": "minecraft:spruce_slab",
+    "t": "minecraft:cyan_carpet"
   },
   "pattern": [
     " ct",

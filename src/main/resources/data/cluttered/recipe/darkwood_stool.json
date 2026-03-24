@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "minecraft:spruce_log"
-    },
-    {
-      "item": "minecraft:wooden_axe"
-    }
+    "minecraft:spruce_log",
+    "minecraft:wooden_axe"
   ],
   "result": {
     "count": 2,

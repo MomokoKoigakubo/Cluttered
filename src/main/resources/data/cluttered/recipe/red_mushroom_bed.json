@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "tag": "minecraft:beds"
-    },
-    "r": {
-      "item": "cluttered:red_mushroom_cap"
-    }
+    "b": "#minecraft:beds",
+    "r": "cluttered:red_mushroom_cap"
   },
   "pattern": [
     "rbr"

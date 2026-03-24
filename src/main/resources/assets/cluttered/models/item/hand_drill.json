@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "cluttered:item/hand_drill"
+    "layer0": "cluttered:item/hand_drill",
+    "particle": "cluttered:item/hand_drill"
   }
 }

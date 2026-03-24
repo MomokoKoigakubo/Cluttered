@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "g": {
-      "item": "minecraft:poppy"
-    },
-    "p": {
-      "tag": "minecraft:planks"
-    },
-    "w": {
-      "item": "minecraft:magenta_wool"
-    }
+    "g": "minecraft:poppy",
+    "p": "#minecraft:planks",
+    "w": "minecraft:magenta_wool"
   },
   "pattern": [
     "www",

@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "f": {
-      "item": "minecraft:feather"
-    },
-    "p": {
-      "tag": "minecraft:planks"
-    },
-    "s": {
-      "item": "minecraft:stick"
-    }
+    "f": "minecraft:feather",
+    "p": "#minecraft:planks",
+    "s": "minecraft:stick"
   },
   "pattern": [
     " p ",

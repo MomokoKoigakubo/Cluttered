@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "f": {
-      "item": "cluttered:sycamore_fence"
-    },
-    "p": {
-      "item": "cluttered:sycamore_planks"
-    },
-    "s": {
-      "item": "cluttered:sycamore_slab"
-    }
+    "f": "cluttered:sycamore_fence",
+    "p": "cluttered:sycamore_planks",
+    "s": "cluttered:sycamore_slab"
   },
   "pattern": [
     "sss",

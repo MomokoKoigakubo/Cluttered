@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "f": {
-      "item": "cluttered:stars_pendant"
-    },
-    "m": {
-      "item": "cluttered:moon_pendant"
-    },
-    "s": {
-      "item": "minecraft:stick"
-    }
+    "f": "cluttered:stars_pendant",
+    "m": "cluttered:moon_pendant",
+    "s": "minecraft:stick"
   },
   "pattern": [
     "sss",

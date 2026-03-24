@@ -3,6 +3,7 @@
   "textures": {
     "front": "cluttered:block/chalcedony_helix",
     "side": "cluttered:block/chalcedony_helix",
-    "top": "cluttered:block/chalcedony_helix"
+    "top": "cluttered:block/chalcedony_helix",
+    "particle": "cluttered:block/chalcedony_helix"
   }
 }

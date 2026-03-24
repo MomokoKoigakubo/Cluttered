@@ -2,6 +2,7 @@
   "parent": "minecraft:block/door_top_right_open",
   "textures": {
     "bottom": "cluttered:block/art_nouveau_door_bottom",
-    "top": "cluttered:block/art_nouveau_door_top"
+    "top": "cluttered:block/art_nouveau_door_top",
+    "particle": "cluttered:block/art_nouveau_door_bottom"
   }
 }

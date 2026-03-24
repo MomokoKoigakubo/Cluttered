@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "g": {
-      "item": "minecraft:green_dye"
-    },
-    "p": {
-      "tag": "minecraft:planks"
-    },
-    "s": {
-      "item": "minecraft:string"
-    }
+    "g": "minecraft:green_dye",
+    "p": "#minecraft:planks",
+    "s": "minecraft:string"
   },
   "pattern": [
     "sps",

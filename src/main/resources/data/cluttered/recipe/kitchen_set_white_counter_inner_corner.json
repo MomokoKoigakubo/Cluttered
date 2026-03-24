@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "d": {
-      "item": "minecraft:white_dye"
-    },
-    "p": {
-      "tag": "minecraft:planks"
-    },
-    "s": {
-      "tag": "minecraft:stone_crafting_materials"
-    }
+    "d": "minecraft:white_dye",
+    "p": "#minecraft:planks",
+    "s": "#minecraft:stone_crafting_materials"
   },
   "pattern": [
     "sss",

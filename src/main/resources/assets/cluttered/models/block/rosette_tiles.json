@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:block/template_glazed_terracotta",
   "textures": {
-    "pattern": "cluttered:block/rosette_tiles"
+    "pattern": "cluttered:block/rosette_tiles",
+    "particle": "cluttered:block/rosette_tiles"
   }
 }

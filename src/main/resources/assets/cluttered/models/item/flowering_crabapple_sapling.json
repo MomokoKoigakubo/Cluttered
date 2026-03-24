@@ -1,1 +1,7 @@
-{"parent":"minecraft:item/generated","textures":{"layer0":"cluttered:block/crabapple_sapling"}}
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "cluttered:block/crabapple_sapling",
+    "particle": "cluttered:block/crabapple_sapling"
+  }
+}

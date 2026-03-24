@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "b": {
-      "item": "minecraft:book"
-    },
-    "p": {
-      "item": "cluttered:blue_mushroom_planks"
-    }
+    "b": "minecraft:book",
+    "p": "cluttered:blue_mushroom_planks"
   },
   "pattern": [
     "ppp",

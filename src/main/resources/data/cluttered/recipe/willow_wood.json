@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "l": {
-      "item": "cluttered:willow_log"
-    }
+    "l": "cluttered:willow_log"
   },
   "pattern": [
     "ll",

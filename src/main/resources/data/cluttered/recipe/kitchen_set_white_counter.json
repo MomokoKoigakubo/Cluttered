@@ -2,18 +2,10 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "c": {
-      "item": "minecraft:chest"
-    },
-    "d": {
-      "item": "minecraft:white_dye"
-    },
-    "p": {
-      "tag": "minecraft:planks"
-    },
-    "s": {
-      "tag": "minecraft:stone_crafting_materials"
-    }
+    "c": "minecraft:chest",
+    "d": "minecraft:white_dye",
+    "p": "#minecraft:planks",
+    "s": "#minecraft:stone_crafting_materials"
   },
   "pattern": [
     "sss",

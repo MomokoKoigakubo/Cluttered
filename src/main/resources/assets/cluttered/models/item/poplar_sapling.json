@@ -2,6 +2,7 @@
   "parent": "minecraft:item/generated",
   "render_type": "minecraft:cutout",
   "textures": {
-    "layer0": "cluttered:block/poplar_sapling"
+    "layer0": "cluttered:block/poplar_sapling",
+    "particle": "cluttered:block/poplar_sapling"
   }
 }

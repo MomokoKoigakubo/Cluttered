@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "s": {
-      "item": "minecraft:string"
-    },
-    "w": {
-      "item": "cluttered:stars_pendant"
-    }
+    "s": "minecraft:string",
+    "w": "cluttered:stars_pendant"
   },
   "pattern": [
     "sss",

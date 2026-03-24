@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "cluttered:item/sycamore_hanging_sign"
+    "layer0": "cluttered:item/sycamore_hanging_sign",
+    "particle": "cluttered:item/sycamore_hanging_sign"
   }
 }

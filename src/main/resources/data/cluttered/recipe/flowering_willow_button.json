@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "cluttered:flowering_willow_planks"
-    }
+    "cluttered:flowering_willow_planks"
   ],
   "result": {
     "id": "cluttered:flowering_willow_button",

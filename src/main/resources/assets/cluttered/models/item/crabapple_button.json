@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:block/button_inventory",
   "textures": {
-    "texture": "cluttered:block/crabapple_planks"
+    "texture": "cluttered:block/crabapple_planks",
+    "particle": "cluttered:block/crabapple_planks"
   }
 }

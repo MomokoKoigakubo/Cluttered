@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "b": {
-      "item": "cluttered:flowering_poplar_slab"
-    },
-    "p": {
-      "item": "cluttered:flowering_poplar_planks"
-    }
+    "b": "cluttered:flowering_poplar_slab",
+    "p": "cluttered:flowering_poplar_planks"
   },
   "pattern": [
     "bbb",

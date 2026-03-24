@@ -3,6 +3,7 @@
   "textures": {
     "front": "cluttered:block/deep_chalcedony_border",
     "side": "cluttered:block/deep_chalcedony_border",
-    "top": "cluttered:block/deep_chalcedony_border"
+    "top": "cluttered:block/deep_chalcedony_border",
+    "particle": "cluttered:block/deep_chalcedony_border"
   }
 }

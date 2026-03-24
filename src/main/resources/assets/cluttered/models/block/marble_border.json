@@ -3,6 +3,7 @@
   "textures": {
     "front": "cluttered:block/marble_border",
     "side": "cluttered:block/marble_border",
-    "top": "cluttered:block/marble_border"
+    "top": "cluttered:block/marble_border",
+    "particle": "cluttered:block/marble_border"
   }
 }

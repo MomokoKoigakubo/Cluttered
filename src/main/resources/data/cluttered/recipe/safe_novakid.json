@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "minecraft:iron_block"
-    },
-    "c": {
-      "item": "minecraft:chest"
-    },
-    "i": {
-      "item": "minecraft:iron_ingot"
-    }
+    "b": "minecraft:iron_block",
+    "c": "minecraft:chest",
+    "i": "minecraft:iron_ingot"
   },
   "pattern": [
     "iii",

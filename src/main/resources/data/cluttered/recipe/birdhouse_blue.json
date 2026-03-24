@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "minecraft:blue_dye"
-    },
-    {
-      "item": "cluttered:birdhouse_unpainted"
-    }
+    "minecraft:blue_dye",
+    "cluttered:birdhouse_unpainted"
   ],
   "result": {
     "id": "cluttered:birdhouse_blue",

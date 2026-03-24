@@ -5,7 +5,8 @@ import net.minecraft.core.BlockPos;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.InteractionHand;
-import net.minecraft.world.ItemInteractionResult;
+import net.minecraft.world.InteractionResult;
+
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Items;
@@ -29,32 +30,32 @@ public class SinkBlock extends FurnitureBlock {
     }
 
     @Override
-    protected ItemInteractionResult useItemOn(ItemStack stack, BlockState state, Level level,
+    protected InteractionResult useItemOn(ItemStack stack, BlockState state, Level level,
                                                BlockPos pos, Player player, InteractionHand hand,
                                                BlockHitResult hit) {
         if (stack.is(Items.BUCKET)) {
-            if (!level.isClientSide) {
+            if (!level.isClientSide()) {
                 if (!player.isCreative()) {
                     stack.shrink(1);
                 }
                 player.getInventory().add(new ItemStack(Items.WATER_BUCKET));
                 level.playSound(null, pos, SoundEvents.BUCKET_FILL, SoundSource.BLOCKS, 1.0F, 1.0F);
             }
-            return ItemInteractionResult.sidedSuccess(level.isClientSide);
+            return InteractionResult.SUCCESS;
         }
 
         if (stack.is(Items.WATER_BUCKET)) {
-            if (!level.isClientSide) {
+            if (!level.isClientSide()) {
                 if (!player.isCreative()) {
                     player.setItemInHand(hand, new ItemStack(Items.BUCKET));
                 }
                 level.playSound(null, pos, SoundEvents.BUCKET_EMPTY, SoundSource.BLOCKS, 1.0F, 1.0F);
             }
-            return ItemInteractionResult.sidedSuccess(level.isClientSide);
+            return InteractionResult.SUCCESS;
         }
 
         if (stack.is(Items.GLASS_BOTTLE)) {
-            if (!level.isClientSide) {
+            if (!level.isClientSide()) {
                 if (!player.isCreative()) {
                     stack.shrink(1);
                 }
@@ -62,9 +63,9 @@ public class SinkBlock extends FurnitureBlock {
                 player.getInventory().add(waterBottle);
                 level.playSound(null, pos, SoundEvents.BOTTLE_FILL, SoundSource.BLOCKS, 1.0F, 1.0F);
             }
-            return ItemInteractionResult.sidedSuccess(level.isClientSide);
+            return InteractionResult.SUCCESS;
         }
 
-        return ItemInteractionResult.PASS_TO_DEFAULT_BLOCK_INTERACTION;
+        return InteractionResult.TRY_WITH_EMPTY_HAND;
     }
 }

@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "cluttered:block/flowering_willow_planks"
+    "all": "cluttered:block/flowering_willow_planks",
+    "particle": "cluttered:block/flowering_willow_planks"
   }
 }

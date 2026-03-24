@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "c": {
-      "item": "minecraft:copper_ingot"
-    },
-    "n": {
-      "item": "minecraft:iron_nugget"
-    }
+    "c": "minecraft:copper_ingot",
+    "n": "minecraft:iron_nugget"
   },
   "pattern": [
     "cc",

@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "minecraft:stone_bricks"
-    },
-    "s": {
-      "item": "minecraft:stone"
-    }
+    "b": "minecraft:stone_bricks",
+    "s": "minecraft:stone"
   },
   "pattern": [
     "sbs",

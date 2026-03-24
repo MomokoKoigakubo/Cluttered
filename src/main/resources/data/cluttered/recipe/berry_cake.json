@@ -2,21 +2,11 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "minecraft:milk_bucket"
-    },
-    "c": {
-      "item": "minecraft:sweet_berries"
-    },
-    "e": {
-      "item": "minecraft:egg"
-    },
-    "s": {
-      "item": "minecraft:sugar"
-    },
-    "w": {
-      "item": "minecraft:wheat"
-    }
+    "b": "minecraft:milk_bucket",
+    "c": "minecraft:sweet_berries",
+    "e": "minecraft:egg",
+    "s": "minecraft:sugar",
+    "w": "minecraft:wheat"
   },
   "pattern": [
     "bcb",

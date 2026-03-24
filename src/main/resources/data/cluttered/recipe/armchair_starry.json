@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "g": {
-      "item": "minecraft:sunflower"
-    },
-    "p": {
-      "tag": "minecraft:planks"
-    },
-    "w": {
-      "item": "minecraft:blue_wool"
-    }
+    "g": "minecraft:sunflower",
+    "p": "#minecraft:planks",
+    "w": "minecraft:blue_wool"
   },
   "pattern": [
     "www",

@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:block/button",
   "textures": {
-    "texture": "cluttered:block/sycamore_planks"
+    "texture": "cluttered:block/sycamore_planks",
+    "particle": "cluttered:block/sycamore_planks"
   }
 }

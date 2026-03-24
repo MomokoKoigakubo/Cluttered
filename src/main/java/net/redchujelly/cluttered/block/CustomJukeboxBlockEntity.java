@@ -1,12 +1,12 @@
 package net.redchujelly.cluttered.block;
 
 import net.minecraft.core.BlockPos;
-import net.minecraft.core.HolderLookup;
-import net.minecraft.nbt.CompoundTag;
 import net.minecraft.world.Clearable;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.level.block.entity.BlockEntity;
 import net.minecraft.world.level.block.state.BlockState;
+import net.minecraft.world.level.storage.ValueInput;
+import net.minecraft.world.level.storage.ValueOutput;
 import net.redchujelly.cluttered.registry.ModBlockEntities;
 
 public class CustomJukeboxBlockEntity extends BlockEntity implements Clearable {
@@ -31,18 +31,16 @@ public class CustomJukeboxBlockEntity extends BlockEntity implements Clearable {
     }
 
     @Override
-    protected void saveAdditional(CompoundTag tag, HolderLookup.Provider registries) {
-        super.saveAdditional(tag, registries);
+    protected void saveAdditional(ValueOutput output) {
+        super.saveAdditional(output);
         if (!record.isEmpty()) {
-            tag.put("RecordItem", record.save(registries));
+            output.store("RecordItem", ItemStack.CODEC, record);
         }
     }
 
     @Override
-    protected void loadAdditional(CompoundTag tag, HolderLookup.Provider registries) {
-        super.loadAdditional(tag, registries);
-        if (tag.contains("RecordItem")) {
-            record = ItemStack.parse(registries, tag.getCompound("RecordItem")).orElse(ItemStack.EMPTY);
-        }
+    protected void loadAdditional(ValueInput input) {
+        super.loadAdditional(input);
+        record = input.read("RecordItem", ItemStack.CODEC).orElse(ItemStack.EMPTY);
     }
 }

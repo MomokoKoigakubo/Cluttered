@@ -1,6 +1,7 @@
 {
   "parent": "cluttered:block/small_spice_jar_1",
   "textures": {
-    "1": "cluttered:block/small_spice_jar_4"
+    "1": "cluttered:block/small_spice_jar_4",
+    "particle": "cluttered:block/small_spice_jar_4"
   }
 }

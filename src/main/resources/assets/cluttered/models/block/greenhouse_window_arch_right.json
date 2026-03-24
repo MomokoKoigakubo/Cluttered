@@ -1,6 +1,5 @@
 {
   "parent": "minecraft:block/cube",
-  "render_type": "minecraft:cutout",
   "textures": {
     "down": "cluttered:block/greenhouse_window_arch_right",
     "east": "cluttered:block/greenhouse_window_arch_right",

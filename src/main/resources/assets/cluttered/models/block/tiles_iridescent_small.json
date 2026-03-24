@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "cluttered:block/tiles_iridescent_small"
+    "all": "cluttered:block/tiles_iridescent_small",
+    "particle": "cluttered:block/tiles_iridescent_small"
   }
 }

@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "b": {
-      "item": "cluttered:sycamore_slab"
-    },
-    "p": {
-      "item": "cluttered:sycamore_planks"
-    }
+    "b": "cluttered:sycamore_slab",
+    "p": "cluttered:sycamore_planks"
   },
   "pattern": [
     "bbb",

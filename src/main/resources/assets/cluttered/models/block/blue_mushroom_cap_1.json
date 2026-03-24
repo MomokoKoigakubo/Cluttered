@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "cluttered:block/blue_mushroom_cap_2"
+    "all": "cluttered:block/blue_mushroom_cap_2",
+    "particle": "cluttered:block/blue_mushroom_cap_2"
   }
 }

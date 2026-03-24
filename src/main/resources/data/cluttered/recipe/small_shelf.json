@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "s": {
-      "item": "minecraft:spruce_slab"
-    }
+    "s": "minecraft:spruce_slab"
   },
   "pattern": [
     "sss"

@@ -3,13 +3,13 @@ package net.redchujelly.cluttered;
 import net.fabricmc.api.ModInitializer;
 import net.fabricmc.fabric.api.entity.event.v1.EntitySleepEvents;
 import net.fabricmc.fabric.api.loot.v3.LootTableEvents;
-import net.fabricmc.fabric.api.registry.FuelRegistry;
+import net.fabricmc.fabric.api.registry.FuelRegistryEvents;
 import net.minecraft.world.level.storage.loot.LootPool;
 import net.minecraft.world.level.storage.loot.entries.LootItem;
 import net.minecraft.world.level.storage.loot.predicates.LootItemRandomChanceCondition;
 import net.minecraft.world.level.storage.loot.providers.number.UniformGenerator;
 import net.minecraft.core.BlockPos;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.level.block.Block;
 import net.redchujelly.cluttered.block.multiblock.MultiblockBedBlock;
@@ -46,28 +46,30 @@ public class ClutteredMod implements ModInitializer {
             Block block = entry.getValue();
             if ((name.endsWith("_log") || name.endsWith("_wood")) && !name.startsWith("stripped_")) {
                 Block stripped = ModBlocks.BLOCKS.get(
-                        ResourceLocation.fromNamespaceAndPath(MOD_ID, "stripped_" + name));
+                        Identifier.fromNamespaceAndPath(MOD_ID, "stripped_" + name));
                 if (stripped != null) {
                     net.fabricmc.fabric.api.registry.StrippableBlockRegistry.register(block, stripped);
                 }
             }
         }
 
-        for (var entry : ModBlocks.BLOCKS.entrySet()) {
-            String name = entry.getKey().getPath();
-            Block block = entry.getValue();
-            if (name.endsWith("_log") || name.endsWith("_wood") || name.endsWith("_planks")) {
-                FuelRegistry.INSTANCE.add(block, 300);
-            } else if (name.endsWith("_slab")) {
-                FuelRegistry.INSTANCE.add(block, 150);
-            } else if (name.endsWith("_button") || name.endsWith("_sapling")) {
-                FuelRegistry.INSTANCE.add(block, 100);
+        FuelRegistryEvents.BUILD.register((builder, context) -> {
+            for (var entry : ModBlocks.BLOCKS.entrySet()) {
+                String name = entry.getKey().getPath();
+                Block block = entry.getValue();
+                if (name.endsWith("_log") || name.endsWith("_wood") || name.endsWith("_planks")) {
+                    builder.add(block, 300);
+                } else if (name.endsWith("_slab")) {
+                    builder.add(block, 150);
+                } else if (name.endsWith("_button") || name.endsWith("_sapling")) {
+                    builder.add(block, 100);
+                }
             }
-        }
+        });
 
 
         LootTableEvents.MODIFY.register((key, tableBuilder, source, registries) -> {
-            String path = key.location().getPath();
+            String path = key.identifier().getPath();
             if (path.contains("chests/spawn_bonus_chest") || path.contains("chests/abandoned_mineshaft")
                     || path.contains("chests/simple_dungeon") || path.contains("chests/shipwreck_supply")
                     || path.contains("chests/village")) {
@@ -78,7 +80,7 @@ public class ClutteredMod implements ModInitializer {
                         .when(LootItemRandomChanceCondition.randomChance(0.15f));
                 for (String sapling : saplings) {
                     Block saplingBlock = ModBlocks.BLOCKS.get(
-                            ResourceLocation.fromNamespaceAndPath(MOD_ID, sapling));
+                            Identifier.fromNamespaceAndPath(MOD_ID, sapling));
                     if (saplingBlock != null) {
                         pool.add(LootItem.lootTableItem(saplingBlock));
                     }
@@ -88,18 +90,24 @@ public class ClutteredMod implements ModInitializer {
         });
 
 
-        net.fabricmc.fabric.api.object.builder.v1.trade.TradeOfferHelper.registerWanderingTraderOffers(1, trades -> {
+        net.fabricmc.fabric.api.object.builder.v1.trade.TradeOfferHelper.registerWanderingTraderOffers(builder -> {
             String[] saplings = {"willow_sapling", "poplar_sapling", "blue_mushroom_sapling",
                     "red_mushroom_sapling", "crabapple_sapling", "sycamore_sapling", "fluorescent_maple_sapling"};
+            java.util.List<net.minecraft.world.entity.npc.villager.VillagerTrades.ItemListing> listings = new java.util.ArrayList<>();
             for (String sapling : saplings) {
                 Block saplingBlock = ModBlocks.BLOCKS.get(
-                        ResourceLocation.fromNamespaceAndPath(MOD_ID, sapling));
+                        Identifier.fromNamespaceAndPath(MOD_ID, sapling));
                 if (saplingBlock != null) {
                     final Block sb = saplingBlock;
-                    trades.add((trader, random) -> new net.minecraft.world.item.trading.MerchantOffer(
+                    listings.add((serverLevel, trader, random) -> new net.minecraft.world.item.trading.MerchantOffer(
                             new net.minecraft.world.item.trading.ItemCost(net.minecraft.world.item.Items.EMERALD, 5),
                             new net.minecraft.world.item.ItemStack(sb), 8, 4, 0.2f));
                 }
+            }
+            if (!listings.isEmpty()) {
+                builder.addOffersToPool(
+                        net.fabricmc.fabric.api.object.builder.v1.trade.TradeOfferHelper.WanderingTraderOffersBuilder.SELL_COMMON_ITEMS_POOL,
+                        listings);
             }
         });
 
@@ -156,7 +164,8 @@ public class ClutteredMod implements ModInitializer {
         EntitySleepEvents.START_SLEEPING.register((entity, sleepingPos) -> {
             if (entity instanceof net.minecraft.server.level.ServerPlayer serverPlayer) {
                 if (entity.level().getBlockState(sleepingPos).getBlock() instanceof MultiblockBedBlock) {
-                    serverPlayer.setRespawnPosition(serverPlayer.level().dimension(), sleepingPos, serverPlayer.getYRot(), true, true);
+                    serverPlayer.setRespawnPosition(new net.minecraft.server.level.ServerPlayer.RespawnConfig(
+                            net.minecraft.world.level.storage.LevelData.RespawnData.of(serverPlayer.level().dimension(), sleepingPos, serverPlayer.getYRot(), 0.0f), true), true);
                 }
             }
         });

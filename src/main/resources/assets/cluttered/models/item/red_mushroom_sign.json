@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "cluttered:item/red_mushroom_sign"
+    "layer0": "cluttered:item/red_mushroom_sign",
+    "particle": "cluttered:item/red_mushroom_sign"
   }
 }

@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "minecraft:book"
-    },
-    {
-      "item": "minecraft:leather"
-    },
-    {
-      "item": "minecraft:leather"
-    }
+    "minecraft:book",
+    "minecraft:leather",
+    "minecraft:leather"
   ],
   "result": {
     "id": "cluttered:book_open",

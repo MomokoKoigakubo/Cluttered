@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "minecraft:black_dye"
-    },
-    "p": {
-      "item": "minecraft:paper"
-    },
-    "s": {
-      "item": "minecraft:string"
-    }
+    "b": "minecraft:black_dye",
+    "p": "minecraft:paper",
+    "s": "minecraft:string"
   },
   "pattern": [
     "sss",

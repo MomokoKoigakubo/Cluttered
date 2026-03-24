@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "c": {
-      "item": "minecraft:cactus"
-    },
-    "d": {
-      "item": "minecraft:yellow_dye"
-    },
-    "g": {
-      "item": "minecraft:short_grass"
-    }
+    "c": "minecraft:cactus",
+    "d": "minecraft:yellow_dye",
+    "g": "minecraft:short_grass"
   },
   "pattern": [
     "g",

@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "c": {
-      "item": "minecraft:chest"
-    },
-    "d": {
-      "item": "minecraft:pink_dye"
-    },
-    "p": {
-      "tag": "minecraft:planks"
-    }
+    "c": "minecraft:chest",
+    "d": "minecraft:pink_dye",
+    "p": "#minecraft:planks"
   },
   "pattern": [
     "pdp",

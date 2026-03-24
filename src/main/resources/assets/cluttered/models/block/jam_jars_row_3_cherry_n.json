@@ -1,6 +1,7 @@
 {
   "parent": "cluttered:block/jam_jar_row_3",
   "textures": {
-    "0": "cluttered:block/jam_jar_mini_cherry"
+    "0": "cluttered:block/jam_jar_mini_cherry",
+    "particle": "cluttered:block/jam_jar_mini_cherry"
   }
 }

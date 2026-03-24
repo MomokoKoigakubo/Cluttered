@@ -3,6 +3,7 @@
   "textures": {
     "bottom": "cluttered:block/raw_marble",
     "side": "cluttered:block/raw_marble",
-    "top": "cluttered:block/raw_marble"
+    "top": "cluttered:block/raw_marble",
+    "particle": "cluttered:block/raw_marble"
   }
 }

@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "c": {
-      "item": "minecraft:decorated_pot"
-    },
-    "i": {
-      "item": "minecraft:seagrass"
-    }
+    "c": "minecraft:decorated_pot",
+    "i": "minecraft:seagrass"
   },
   "pattern": [
     "i",

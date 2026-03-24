@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "w": {
-      "item": "cluttered:wooden_window_divided"
-    }
+    "w": "cluttered:wooden_window_divided"
   },
   "pattern": [
     "www",

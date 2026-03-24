@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "c": {
-      "item": "minecraft:lime_carpet"
-    },
-    "l": {
-      "item": "minecraft:redstone_lamp"
-    },
-    "s": {
-      "item": "cluttered:scissors_and_thread"
-    }
+    "c": "minecraft:lime_carpet",
+    "l": "minecraft:redstone_lamp",
+    "s": "cluttered:scissors_and_thread"
   },
   "pattern": [
     "scl"

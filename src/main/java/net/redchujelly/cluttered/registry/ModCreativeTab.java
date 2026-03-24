@@ -3,8 +3,9 @@ package net.redchujelly.cluttered.registry;
 import net.fabricmc.fabric.api.itemgroup.v1.FabricItemGroup;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.Registry;
 import net.minecraft.network.chat.Component;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 import net.minecraft.world.item.CreativeModeTab;
 import net.minecraft.world.item.ItemStack;
 import net.minecraft.world.item.Item;
@@ -80,12 +81,12 @@ public class ModCreativeTab {
     public static void init() {
         Registry.register(
                 BuiltInRegistries.CREATIVE_MODE_TAB,
-                ResourceLocation.fromNamespaceAndPath(ClutteredMod.MOD_ID, "cluttered_block_tab"),
+                Identifier.fromNamespaceAndPath(ClutteredMod.MOD_ID, "cluttered_block_tab"),
                 FabricItemGroup.builder()
                         .title(Component.translatable("creativetab.cluttered_tab"))
                         .icon(() -> {
                             Block b = ModBlocks.BLOCKS.getOrDefault(
-                                    ResourceLocation.fromNamespaceAndPath(ClutteredMod.MOD_ID, "willow_planks"),
+                                    Identifier.fromNamespaceAndPath(ClutteredMod.MOD_ID, "willow_planks"),
                                     ModBlocks.BLOCKS.values().iterator().next());
                             return new ItemStack(b);
                         })
@@ -105,12 +106,12 @@ public class ModCreativeTab {
 
         Registry.register(
                 BuiltInRegistries.CREATIVE_MODE_TAB,
-                ResourceLocation.fromNamespaceAndPath(ClutteredMod.MOD_ID, "cluttered_furniture_tab"),
+                Identifier.fromNamespaceAndPath(ClutteredMod.MOD_ID, "cluttered_furniture_tab"),
                 FabricItemGroup.builder()
                         .title(Component.translatable("creativetab.cluttered_furniture_tab"))
                         .icon(() -> {
                             Block b = ModBlocks.BLOCKS.getOrDefault(
-                                    ResourceLocation.fromNamespaceAndPath(ClutteredMod.MOD_ID, "endtable_decor"),
+                                    Identifier.fromNamespaceAndPath(ClutteredMod.MOD_ID, "endtable_decor"),
                                     ModBlocks.BLOCKS.values().iterator().next());
                             return new ItemStack(b);
                         })

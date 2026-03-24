@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "minecraft:bookshelf"
-    },
-    "d": {
-      "item": "minecraft:dark_oak_planks"
-    }
+    "b": "minecraft:bookshelf",
+    "d": "minecraft:dark_oak_planks"
   },
   "pattern": [
     "dbd",

@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "p": {
-      "item": "minecraft:paper"
-    },
-    "w": {
-      "item": "minecraft:honeycomb"
-    }
+    "p": "minecraft:paper",
+    "w": "minecraft:honeycomb"
   },
   "pattern": [
     " w ",

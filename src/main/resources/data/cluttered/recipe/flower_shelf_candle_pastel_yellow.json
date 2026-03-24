@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "d": {
-      "item": "minecraft:yellow_dye"
-    },
-    "h": {
-      "item": "minecraft:white_dye"
-    },
-    "w": {
-      "item": "minecraft:honeycomb"
-    }
+    "d": "minecraft:yellow_dye",
+    "h": "minecraft:white_dye",
+    "w": "minecraft:honeycomb"
   },
   "pattern": [
     "d",

@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "cluttered:block/x_tile_blue"
+    "all": "cluttered:block/x_tile_blue",
+    "particle": "cluttered:block/x_tile_blue"
   }
 }

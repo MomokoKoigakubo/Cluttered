@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:block/template_glazed_terracotta",
   "textures": {
-    "pattern": "cluttered:block/esperanca_tile"
+    "pattern": "cluttered:block/esperanca_tile",
+    "particle": "cluttered:block/esperanca_tile"
   }
 }

@@ -2,18 +2,10 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "f": {
-      "tag": "minecraft:flowers"
-    },
-    "m": {
-      "item": "minecraft:red_mushroom"
-    },
-    "p": {
-      "tag": "minecraft:wooden_slabs"
-    },
-    "s": {
-      "item": "minecraft:string"
-    }
+    "f": "#minecraft:flowers",
+    "m": "minecraft:red_mushroom",
+    "p": "#minecraft:wooden_slabs",
+    "s": "minecraft:string"
   },
   "pattern": [
     "ppp",

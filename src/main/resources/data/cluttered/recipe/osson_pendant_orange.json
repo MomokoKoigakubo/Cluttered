@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "d": {
-      "item": "minecraft:orange_dye"
-    },
-    "i": {
-      "item": "minecraft:iron_ingot"
-    },
-    "l": {
-      "item": "minecraft:lantern"
-    }
+    "d": "minecraft:orange_dye",
+    "i": "minecraft:iron_ingot",
+    "l": "minecraft:lantern"
   },
   "pattern": [
     "did",

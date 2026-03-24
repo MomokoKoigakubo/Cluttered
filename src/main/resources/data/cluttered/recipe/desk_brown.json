@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "f": {
-      "item": "minecraft:dark_oak_fence"
-    },
-    "p": {
-      "item": "minecraft:dark_oak_planks"
-    },
-    "s": {
-      "item": "minecraft:dark_oak_slab"
-    }
+    "f": "minecraft:dark_oak_fence",
+    "p": "minecraft:dark_oak_planks",
+    "s": "minecraft:dark_oak_slab"
   },
   "pattern": [
     "sss",

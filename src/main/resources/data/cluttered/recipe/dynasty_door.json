@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "c": {
-      "item": "minecraft:copper_ingot"
-    },
-    "w": {
-      "item": "minecraft:warped_planks"
-    }
+    "c": "minecraft:copper_ingot",
+    "w": "minecraft:warped_planks"
   },
   "pattern": [
     "wc",

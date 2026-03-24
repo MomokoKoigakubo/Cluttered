@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "cluttered:pastry_plate"
-    },
-    {
-      "item": "minecraft:wheat"
-    },
-    {
-      "item": "minecraft:egg"
-    }
+    "cluttered:pastry_plate",
+    "minecraft:wheat",
+    "minecraft:egg"
   ],
   "result": {
     "id": "cluttered:croissant",

@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "c": {
-      "item": "minecraft:chest"
-    },
-    "p": {
-      "item": "cluttered:sycamore_planks"
-    },
-    "s": {
-      "tag": "minecraft:saplings"
-    }
+    "c": "minecraft:chest",
+    "p": "cluttered:sycamore_planks",
+    "s": "#minecraft:saplings"
   },
   "pattern": [
     "pcp",

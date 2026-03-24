@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "f": {
-      "item": "minecraft:short_grass"
-    },
-    "p": {
-      "item": "minecraft:flower_pot"
-    },
-    "s": {
-      "item": "minecraft:tripwire_hook"
-    }
+    "f": "minecraft:short_grass",
+    "p": "minecraft:flower_pot",
+    "s": "minecraft:tripwire_hook"
   },
   "pattern": [
     "s",

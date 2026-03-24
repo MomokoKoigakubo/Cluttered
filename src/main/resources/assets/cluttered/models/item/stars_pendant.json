@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "cluttered:block/stars_pendant"
+    "layer0": "cluttered:block/stars_pendant",
+    "particle": "cluttered:block/stars_pendant"
   }
 }

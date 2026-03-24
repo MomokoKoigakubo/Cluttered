@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "minecraft:brown_mushroom"
-    },
-    "g": {
-      "item": "minecraft:glass_bottle"
-    },
-    "m": {
-      "item": "minecraft:red_mushroom"
-    }
+    "b": "minecraft:brown_mushroom",
+    "g": "minecraft:glass_bottle",
+    "m": "minecraft:red_mushroom"
   },
   "pattern": [
     "mb",

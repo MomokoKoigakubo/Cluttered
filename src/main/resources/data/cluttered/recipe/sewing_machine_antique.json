@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "i": {
-      "item": "minecraft:iron_ingot"
-    },
-    "p": {
-      "item": "minecraft:heavy_weighted_pressure_plate"
-    },
-    "t": {
-      "item": "minecraft:string"
-    }
+    "i": "minecraft:iron_ingot",
+    "p": "minecraft:heavy_weighted_pressure_plate",
+    "t": "minecraft:string"
   },
   "pattern": [
     "iii",

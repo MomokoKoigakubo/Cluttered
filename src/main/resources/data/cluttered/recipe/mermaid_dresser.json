@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "c": {
-      "item": "minecraft:chest"
-    },
-    "n": {
-      "item": "minecraft:nautilus_shell"
-    },
-    "p": {
-      "item": "minecraft:prismarine_shard"
-    }
+    "c": "minecraft:chest",
+    "n": "minecraft:nautilus_shell",
+    "p": "minecraft:prismarine_shard"
   },
   "pattern": [
     "pnp",

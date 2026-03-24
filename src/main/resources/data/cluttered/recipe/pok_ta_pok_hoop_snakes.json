@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "minecraft:chiseled_stone_bricks"
-    },
-    "s": {
-      "item": "minecraft:andesite"
-    }
+    "b": "minecraft:chiseled_stone_bricks",
+    "s": "minecraft:andesite"
   },
   "pattern": [
     "sbs",

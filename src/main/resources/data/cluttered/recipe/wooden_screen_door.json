@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "p": {
-      "tag": "minecraft:planks"
-    },
-    "s": {
-      "item": "minecraft:string"
-    }
+    "p": "#minecraft:planks",
+    "s": "minecraft:string"
   },
   "pattern": [
     "ps",

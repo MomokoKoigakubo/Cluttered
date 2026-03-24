@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "cluttered:row_of_small_books"
-    }
+    "b": "cluttered:row_of_small_books"
   },
   "pattern": [
     "bb"

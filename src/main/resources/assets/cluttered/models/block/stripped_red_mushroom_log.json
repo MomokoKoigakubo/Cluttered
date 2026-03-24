@@ -2,6 +2,7 @@
   "parent": "minecraft:block/cube_column",
   "textures": {
     "side": "cluttered:block/red_mushroom_log",
-    "end": "cluttered:block/red_mushroom_log_top"
+    "end": "cluttered:block/red_mushroom_log_top",
+    "particle": "cluttered:block/red_mushroom_log"
   }
 }

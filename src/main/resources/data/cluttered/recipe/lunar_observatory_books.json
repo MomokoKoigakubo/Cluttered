@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "minecraft:book"
-    },
-    "g": {
-      "item": "minecraft:glowstone_dust"
-    }
+    "b": "minecraft:book",
+    "g": "minecraft:glowstone_dust"
   },
   "pattern": [
     " b ",

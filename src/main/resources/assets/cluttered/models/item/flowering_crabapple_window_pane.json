@@ -2,6 +2,7 @@
   "parent": "minecraft:item/generated",
   "render_type": "minecraft:cutout",
   "textures": {
-    "layer0": "cluttered:block/flowering_crabapple_window"
+    "layer0": "cluttered:block/flowering_crabapple_window",
+    "particle": "cluttered:block/flowering_crabapple_window"
   }
 }

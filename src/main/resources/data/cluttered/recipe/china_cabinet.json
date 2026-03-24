@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "g": {
-      "item": "minecraft:glass_pane"
-    },
-    "p": {
-      "tag": "minecraft:planks"
-    },
-    "w": {
-      "item": "minecraft:white_glazed_terracotta"
-    }
+    "g": "minecraft:glass_pane",
+    "p": "#minecraft:planks",
+    "w": "minecraft:white_glazed_terracotta"
   },
   "pattern": [
     "pwp",

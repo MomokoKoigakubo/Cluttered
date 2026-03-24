@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "p": {
-      "item": "minecraft:flower_pot"
-    },
-    "v": {
-      "item": "minecraft:vine"
-    }
+    "p": "minecraft:flower_pot",
+    "v": "minecraft:vine"
   },
   "pattern": [
     "vv",

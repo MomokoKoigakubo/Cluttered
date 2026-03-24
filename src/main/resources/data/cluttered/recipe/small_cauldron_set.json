@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "minecraft:cauldron"
-    },
-    {
-      "item": "minecraft:glass_bottle"
-    },
-    {
-      "item": "minecraft:red_carpet"
-    }
+    "minecraft:cauldron",
+    "minecraft:glass_bottle",
+    "minecraft:red_carpet"
   ],
   "result": {
     "id": "cluttered:small_cauldron_set",

@@ -4,13 +4,14 @@ import com.mojang.serialization.MapCodec;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
+import net.minecraft.core.Registry;
 import net.minecraft.network.chat.Component;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 import net.minecraft.sounds.SoundEvent;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.InteractionHand;
 import net.minecraft.world.InteractionResult;
-import net.minecraft.world.ItemInteractionResult;
+
 import net.minecraft.world.entity.player.Player;
 import net.minecraft.world.item.Item;
 import net.minecraft.world.item.ItemStack;
@@ -45,60 +46,53 @@ public class PolaroidCameraBlock extends FurnitureBlock {
         for (InteractionHand h : InteractionHand.values()) {
             ItemStack s = player.getItemInHand(h);
             if (s.is(Items.PAPER)) {
-                if (!level.isClientSide) {
+                if (!level.isClientSide()) {
                     s.shrink(1);
                     takePolaroid(level, pos);
                 }
-                return InteractionResult.sidedSuccess(level.isClientSide);
+                return InteractionResult.SUCCESS;
             }
         }
-        if (!level.isClientSide) {
+        if (!level.isClientSide()) {
             player.displayClientMessage(Component.literal("Use paper on the camera!"), true);
         }
-        return InteractionResult.sidedSuccess(level.isClientSide);
+        return InteractionResult.SUCCESS;
     }
 
     @Override
-    protected ItemInteractionResult useItemOn(ItemStack stack, BlockState state, Level level, BlockPos pos,
+    protected InteractionResult useItemOn(ItemStack stack, BlockState state, Level level, BlockPos pos,
                                                Player player, InteractionHand hand, BlockHitResult hit) {
         if (stack.is(Items.PAPER)) {
-            if (!level.isClientSide) {
+            if (!level.isClientSide()) {
                 stack.shrink(1);
                 takePolaroid(level, pos);
             }
-            return ItemInteractionResult.sidedSuccess(level.isClientSide);
+            return InteractionResult.SUCCESS;
         }
         ItemStack other = player.getItemInHand(hand == InteractionHand.MAIN_HAND ? InteractionHand.OFF_HAND : InteractionHand.MAIN_HAND);
         if (other.is(Items.PAPER)) {
-            if (!level.isClientSide) {
+            if (!level.isClientSide()) {
                 other.shrink(1);
                 takePolaroid(level, pos);
             }
-            return ItemInteractionResult.sidedSuccess(level.isClientSide);
+            return InteractionResult.SUCCESS;
         }
-        if (!level.isClientSide) {
+        if (!level.isClientSide()) {
             player.displayClientMessage(Component.literal("Use paper on the camera!"), true);
         }
-        return ItemInteractionResult.sidedSuccess(level.isClientSide);
+        return InteractionResult.SUCCESS;
     }
 
     private void takePolaroid(Level level, BlockPos pos) {
         int rand = level.random.nextInt(POLAROID_OUTPUTS.length);
         Block polaroidBlock = ModBlocks.BLOCKS.get(
-                ResourceLocation.fromNamespaceAndPath(ClutteredMod.MOD_ID, POLAROID_OUTPUTS[rand]));
+                Identifier.fromNamespaceAndPath(ClutteredMod.MOD_ID, POLAROID_OUTPUTS[rand]));
         if (polaroidBlock != null) {
             popResource(level, pos, new ItemStack(polaroidBlock));
         }
-        SoundEvent flashSound = BuiltInRegistries.SOUND_EVENT.get(
-                ResourceLocation.fromNamespaceAndPath(ClutteredMod.MOD_ID, "polaroid_flash"));
-        if (flashSound != null) {
-            level.playSound(null, pos, flashSound, SoundSource.BLOCKS, 1.0f, 1.0f);
-        }
+        BuiltInRegistries.SOUND_EVENT.get(
+                Identifier.fromNamespaceAndPath(ClutteredMod.MOD_ID, "polaroid_flash"))
+                .ifPresent(holder -> level.playSound(null, pos, holder.value(), SoundSource.BLOCKS, 1.0f, 1.0f));
     }
 
-    @Override
-    public void appendHoverText(ItemStack stack, Item.TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-        tooltip.add(Component.translatable("cluttered.polaroid_camera.tooltip")
-                .withStyle(net.minecraft.ChatFormatting.GRAY));
-    }
 }

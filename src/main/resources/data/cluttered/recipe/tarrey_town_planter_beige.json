@@ -2,18 +2,10 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "minecraft:bone_block"
-    },
-    "d": {
-      "item": "minecraft:dirt"
-    },
-    "p": {
-      "tag": "minecraft:planks"
-    },
-    "w": {
-      "tag": "minecraft:logs"
-    }
+    "b": "minecraft:bone_block",
+    "d": "minecraft:dirt",
+    "p": "#minecraft:planks",
+    "w": "#minecraft:logs"
   },
   "pattern": [
     "pdp",

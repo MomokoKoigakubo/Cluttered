@@ -2,21 +2,11 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "minecraft:blue_dye"
-    },
-    "g": {
-      "item": "minecraft:green_dye"
-    },
-    "i": {
-      "item": "minecraft:iron_nugget"
-    },
-    "r": {
-      "item": "minecraft:red_dye"
-    },
-    "y": {
-      "item": "minecraft:yellow_dye"
-    }
+    "b": "minecraft:blue_dye",
+    "g": "minecraft:green_dye",
+    "i": "minecraft:iron_nugget",
+    "r": "minecraft:red_dye",
+    "y": "minecraft:yellow_dye"
   },
   "pattern": [
     " y ",

@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "t": {
-      "tag": "minecraft:wooden_fences"
-    }
+    "t": "#minecraft:wooden_fences"
   },
   "pattern": [
     "ttt"

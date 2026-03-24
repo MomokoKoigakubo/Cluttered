@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "l": {
-      "item": "minecraft:ladder"
-    },
-    "p": {
-      "item": "minecraft:flower_pot"
-    },
-    "s": {
-      "tag": "minecraft:wooden_slabs"
-    }
+    "l": "minecraft:ladder",
+    "p": "minecraft:flower_pot",
+    "s": "#minecraft:wooden_slabs"
   },
   "pattern": [
     "lp ",

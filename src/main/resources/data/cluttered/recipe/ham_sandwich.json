@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "cluttered:pastry_plate"
-    },
-    {
-      "item": "minecraft:bread"
-    },
-    {
-      "item": "minecraft:cooked_porkchop"
-    }
+    "cluttered:pastry_plate",
+    "minecraft:bread",
+    "minecraft:cooked_porkchop"
   ],
   "result": {
     "id": "cluttered:ham_sandwich",

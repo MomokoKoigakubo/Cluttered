@@ -2,7 +2,7 @@ package net.redchujelly.cluttered.item;
 
 import net.minecraft.core.BlockPos;
 import net.minecraft.network.chat.Component;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 import net.minecraft.sounds.SoundEvents;
 import net.minecraft.sounds.SoundSource;
 import net.minecraft.world.InteractionResult;
@@ -54,7 +54,7 @@ public class HandDrillItem extends Item {
         Block[] blocks = new Block[names.length];
         for (int i = 0; i < names.length; i++) {
             blocks[i] = ModBlocks.BLOCKS.get(
-                    ResourceLocation.fromNamespaceAndPath(ClutteredMod.MOD_ID, names[i]));
+                    Identifier.fromNamespaceAndPath(ClutteredMod.MOD_ID, names[i]));
         }
         for (int i = 0; i < blocks.length; i++) {
             if (blocks[i] != null && blocks[(i + 1) % blocks.length] != null) {
@@ -72,7 +72,7 @@ public class HandDrillItem extends Item {
 
         Map<Block, Block> cycleMap = getCycleMap();
         if (cycleMap.containsKey(block)) {
-            if (!level.isClientSide) {
+            if (!level.isClientSide()) {
                 Block nextBlock = cycleMap.get(block);
                 BlockState newState = nextBlock.defaultBlockState();
                 if (state.hasProperty(BlockStateProperties.HORIZONTAL_FACING)
@@ -84,7 +84,7 @@ public class HandDrillItem extends Item {
                 level.setBlock(pos, newState, 3);
                 level.playSound(null, pos, SoundEvents.ITEM_FRAME_ROTATE_ITEM, SoundSource.BLOCKS, 1.0f, 1.0f);
             }
-            return InteractionResult.sidedSuccess(level.isClientSide);
+            return InteractionResult.SUCCESS;
         }
 
         if (block instanceof MultiblockBlock || block instanceof DoorBlock) {
@@ -92,15 +92,15 @@ public class HandDrillItem extends Item {
         }
 
         if (state.hasProperty(BlockStateProperties.HORIZONTAL_FACING)) {
-            if (!level.isClientSide) {
+            if (!level.isClientSide()) {
                 net.minecraft.core.Direction current = state.getValue(BlockStateProperties.HORIZONTAL_FACING);
                 BlockState rotated = state.setValue(BlockStateProperties.HORIZONTAL_FACING, current.getClockWise());
                 level.setBlock(pos, rotated, 3);
                 level.playSound(null, pos, SoundEvents.ITEM_FRAME_ROTATE_ITEM, SoundSource.BLOCKS, 1.0f, 1.0f);
             }
-            return InteractionResult.sidedSuccess(level.isClientSide);
+            return InteractionResult.SUCCESS;
         } else if (state.hasProperty(BlockStateProperties.FACING)) {
-            if (!level.isClientSide) {
+            if (!level.isClientSide()) {
                 net.minecraft.core.Direction current = state.getValue(BlockStateProperties.FACING);
                 net.minecraft.core.Direction[] dirs = net.minecraft.core.Direction.values();
                 net.minecraft.core.Direction next = dirs[(current.ordinal() + 1) % dirs.length];
@@ -108,9 +108,9 @@ public class HandDrillItem extends Item {
                 level.setBlock(pos, rotated, 3);
                 level.playSound(null, pos, SoundEvents.ITEM_FRAME_ROTATE_ITEM, SoundSource.BLOCKS, 1.0f, 1.0f);
             }
-            return InteractionResult.sidedSuccess(level.isClientSide);
+            return InteractionResult.SUCCESS;
         } else if (state.hasProperty(BlockStateProperties.AXIS)) {
-            if (!level.isClientSide) {
+            if (!level.isClientSide()) {
                 net.minecraft.core.Direction.Axis current = state.getValue(BlockStateProperties.AXIS);
                 net.minecraft.core.Direction.Axis next = switch (current) {
                     case X -> net.minecraft.core.Direction.Axis.Y;
@@ -121,15 +121,10 @@ public class HandDrillItem extends Item {
                 level.setBlock(pos, rotated, 3);
                 level.playSound(null, pos, SoundEvents.ITEM_FRAME_ROTATE_ITEM, SoundSource.BLOCKS, 1.0f, 1.0f);
             }
-            return InteractionResult.sidedSuccess(level.isClientSide);
+            return InteractionResult.SUCCESS;
         }
 
         return InteractionResult.PASS;
     }
 
-    @Override
-    public void appendHoverText(ItemStack stack, TooltipContext context, List<Component> tooltip, TooltipFlag flag) {
-        tooltip.add(Component.translatable("item.cluttered.hand_drill.tooltip")
-                .withStyle(net.minecraft.ChatFormatting.GRAY));
-    }
 }

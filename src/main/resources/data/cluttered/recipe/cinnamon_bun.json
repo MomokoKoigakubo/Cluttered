@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "cluttered:pastry_plate"
-    },
-    {
-      "item": "minecraft:wheat"
-    },
-    {
-      "item": "minecraft:honey_bottle"
-    }
+    "cluttered:pastry_plate",
+    "minecraft:wheat",
+    "minecraft:honey_bottle"
   ],
   "result": {
     "id": "cluttered:cinnamon_bun",

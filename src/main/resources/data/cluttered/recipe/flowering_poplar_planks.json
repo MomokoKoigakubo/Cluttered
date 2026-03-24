@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shapeless",
   "category": "building",
   "ingredients": [
-    {
-      "tag": "minecraft:flowering_poplar_logs"
-    }
+    "#minecraft:flowering_poplar_logs"
   ],
   "result": {
     "count": 4,

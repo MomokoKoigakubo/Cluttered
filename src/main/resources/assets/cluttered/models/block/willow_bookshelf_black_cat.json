@@ -2,6 +2,7 @@
   "parent": "minecraft:block/cube_column",
   "textures": {
     "end": "cluttered:block/willow_planks",
-    "side": "cluttered:block/willow_bookshelf_black_cat"
+    "side": "cluttered:block/willow_bookshelf_black_cat",
+    "particle": "cluttered:block/willow_planks"
   }
 }

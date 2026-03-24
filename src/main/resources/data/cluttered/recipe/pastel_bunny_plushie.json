@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "minecraft:cyan_wool"
-    },
-    "p": {
-      "item": "minecraft:pink_wool"
-    }
+    "b": "minecraft:cyan_wool",
+    "p": "minecraft:pink_wool"
   },
   "pattern": [
     "p p",

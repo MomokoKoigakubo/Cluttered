@@ -2,18 +2,10 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "minecraft:flower_pot"
-    },
-    {
-      "tag": "minecraft:candles"
-    },
-    {
-      "item": "minecraft:book"
-    },
-    {
-      "item": "cluttered:desk_brown"
-    }
+    "minecraft:flower_pot",
+    "#minecraft:candles",
+    "minecraft:book",
+    "cluttered:desk_brown"
   ],
   "result": {
     "id": "cluttered:desk_brown_cluttered",

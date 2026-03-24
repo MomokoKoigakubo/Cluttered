@@ -2,21 +2,11 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "minecraft:blue_wool"
-    },
-    "i": {
-      "item": "minecraft:iron_ingot"
-    },
-    "m": {
-      "item": "minecraft:magenta_wool"
-    },
-    "n": {
-      "item": "minecraft:iron_nugget"
-    },
-    "p": {
-      "item": "minecraft:purple_wool"
-    }
+    "b": "minecraft:blue_wool",
+    "i": "minecraft:iron_ingot",
+    "m": "minecraft:magenta_wool",
+    "n": "minecraft:iron_nugget",
+    "p": "minecraft:purple_wool"
   },
   "pattern": [
     "nin",

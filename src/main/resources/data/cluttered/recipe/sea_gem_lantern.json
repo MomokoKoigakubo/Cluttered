@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "g": {
-      "item": "minecraft:gold_nugget"
-    },
-    "p": {
-      "item": "minecraft:prismarine_crystals"
-    }
+    "g": "minecraft:gold_nugget",
+    "p": "minecraft:prismarine_crystals"
   },
   "pattern": [
     "ggg",

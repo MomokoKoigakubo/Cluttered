@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "q": {
-      "item": "minecraft:quartz_block"
-    },
-    "t": {
-      "item": "minecraft:terracotta"
-    }
+    "q": "minecraft:quartz_block",
+    "t": "minecraft:terracotta"
   },
   "pattern": [
     "tqt",

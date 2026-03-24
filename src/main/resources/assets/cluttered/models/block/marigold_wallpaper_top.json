@@ -2,6 +2,7 @@
   "parent": "minecraft:block/cube_column",
   "textures": {
     "end": "cluttered:block/marigold_wallpaper",
-    "side": "cluttered:block/marigold_wallpaper_top"
+    "side": "cluttered:block/marigold_wallpaper_top",
+    "particle": "cluttered:block/marigold_wallpaper"
   }
 }

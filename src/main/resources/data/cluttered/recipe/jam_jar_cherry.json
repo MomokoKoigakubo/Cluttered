@@ -2,18 +2,10 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "d": {
-      "item": "minecraft:red_dye"
-    },
-    "g": {
-      "item": "minecraft:glass"
-    },
-    "h": {
-      "item": "minecraft:sweet_berries"
-    },
-    "s": {
-      "item": "minecraft:sugar"
-    }
+    "d": "minecraft:red_dye",
+    "g": "minecraft:glass",
+    "h": "minecraft:sweet_berries",
+    "s": "minecraft:sugar"
   },
   "pattern": [
     "gdg",

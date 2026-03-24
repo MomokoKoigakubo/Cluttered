@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "g": {
-      "item": "minecraft:gold_nugget"
-    },
-    "p": {
-      "tag": "minecraft:planks"
-    },
-    "w": {
-      "item": "minecraft:white_wool"
-    }
+    "g": "minecraft:gold_nugget",
+    "p": "#minecraft:planks",
+    "w": "minecraft:white_wool"
   },
   "pattern": [
     "www",

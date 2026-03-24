@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "g": {
-      "item": "cluttered:flowering_crabapple_window"
-    }
+    "g": "cluttered:flowering_crabapple_window"
   },
   "pattern": [
     "ggg",

@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "c": {
-      "item": "minecraft:copper_ingot"
-    },
-    "s": {
-      "item": "minecraft:soul_lantern"
-    }
+    "c": "minecraft:copper_ingot",
+    "s": "minecraft:soul_lantern"
   },
   "pattern": [
     "c",

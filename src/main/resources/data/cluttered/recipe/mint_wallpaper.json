@@ -2,21 +2,11 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "b": {
-      "item": "minecraft:brown_dye"
-    },
-    "k": {
-      "item": "minecraft:white_dye"
-    },
-    "l": {
-      "item": "minecraft:lime_dye"
-    },
-    "p": {
-      "item": "minecraft:paper"
-    },
-    "w": {
-      "tag": "minecraft:planks"
-    }
+    "b": "minecraft:brown_dye",
+    "k": "minecraft:white_dye",
+    "l": "minecraft:lime_dye",
+    "p": "minecraft:paper",
+    "w": "#minecraft:planks"
   },
   "pattern": [
     "ppp",

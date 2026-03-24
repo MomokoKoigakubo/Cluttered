@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "b": {
-      "item": "minecraft:blaze_powder"
-    },
-    "t": {
-      "item": "minecraft:terracotta"
-    }
+    "b": "minecraft:blaze_powder",
+    "t": "minecraft:terracotta"
   },
   "pattern": [
     "ttt",

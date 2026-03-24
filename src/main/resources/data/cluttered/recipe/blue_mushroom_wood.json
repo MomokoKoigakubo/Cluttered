@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "l": {
-      "item": "cluttered:blue_mushroom_log"
-    }
+    "l": "cluttered:blue_mushroom_log"
   },
   "pattern": [
     "ll",

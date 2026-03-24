@@ -2,21 +2,11 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "c": {
-      "item": "cluttered:croissant"
-    },
-    "g": {
-      "item": "minecraft:glass_pane"
-    },
-    "m": {
-      "item": "cluttered:blueberry_muffin"
-    },
-    "p": {
-      "item": "cluttered:chocolate_croissant"
-    },
-    "r": {
-      "item": "cluttered:cinnamon_bun"
-    }
+    "c": "cluttered:croissant",
+    "g": "minecraft:glass_pane",
+    "m": "cluttered:blueberry_muffin",
+    "p": "cluttered:chocolate_croissant",
+    "r": "cluttered:cinnamon_bun"
   },
   "pattern": [
     "ggg",

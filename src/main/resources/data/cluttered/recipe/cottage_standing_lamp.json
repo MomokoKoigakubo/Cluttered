@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "minecraft:redstone_lamp"
-    },
-    "d": {
-      "item": "minecraft:dark_oak_planks"
-    },
-    "w": {
-      "item": "minecraft:white_carpet"
-    }
+    "b": "minecraft:redstone_lamp",
+    "d": "minecraft:dark_oak_planks",
+    "w": "minecraft:white_carpet"
   },
   "pattern": [
     "wbw",

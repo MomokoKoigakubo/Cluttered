@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "cluttered:block/bricks_varying_3"
+    "all": "cluttered:block/bricks_varying_3",
+    "particle": "cluttered:block/bricks_varying_3"
   }
 }

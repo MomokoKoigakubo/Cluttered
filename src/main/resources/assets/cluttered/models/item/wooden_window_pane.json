@@ -2,6 +2,7 @@
   "parent": "minecraft:item/generated",
   "render_type": "minecraft:cutout",
   "textures": {
-    "layer0": "cluttered:block/wooden_window_divided"
+    "layer0": "cluttered:block/wooden_window_divided",
+    "particle": "cluttered:block/wooden_window_divided"
   }
 }

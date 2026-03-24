@@ -2,18 +2,10 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "minecraft:barrel"
-    },
-    "j": {
-      "item": "minecraft:glass_bottle"
-    },
-    "r": {
-      "item": "minecraft:book"
-    },
-    "s": {
-      "item": "minecraft:spruce_slab"
-    }
+    "b": "minecraft:barrel",
+    "j": "minecraft:glass_bottle",
+    "r": "minecraft:book",
+    "s": "minecraft:spruce_slab"
   },
   "pattern": [
     "ss",

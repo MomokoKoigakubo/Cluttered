@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "g": {
-      "item": "minecraft:glass"
-    },
-    "p": {
-      "item": "cluttered:blue_mushroom_planks"
-    }
+    "g": "minecraft:glass",
+    "p": "cluttered:blue_mushroom_planks"
   },
   "pattern": [
     "ppp",

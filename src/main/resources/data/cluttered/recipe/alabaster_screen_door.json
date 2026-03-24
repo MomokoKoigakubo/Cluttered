@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "p": {
-      "item": "minecraft:calcite"
-    },
-    "s": {
-      "item": "minecraft:string"
-    }
+    "p": "minecraft:calcite",
+    "s": "minecraft:string"
   },
   "pattern": [
     "ps",

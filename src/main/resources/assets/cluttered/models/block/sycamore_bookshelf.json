@@ -2,6 +2,7 @@
   "parent": "minecraft:block/cube_column",
   "textures": {
     "end": "cluttered:block/sycamore_planks",
-    "side": "cluttered:block/sycamore_bookshelf"
+    "side": "cluttered:block/sycamore_bookshelf",
+    "particle": "cluttered:block/sycamore_planks"
   }
 }

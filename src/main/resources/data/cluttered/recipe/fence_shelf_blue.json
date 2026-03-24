@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "f": {
-      "tag": "minecraft:wooden_fences"
-    },
-    "p": {
-      "tag": "minecraft:planks"
-    },
-    "q": {
-      "item": "minecraft:flower_pot"
-    }
+    "f": "#minecraft:wooden_fences",
+    "p": "#minecraft:planks",
+    "q": "minecraft:flower_pot"
   },
   "pattern": [
     "fff",

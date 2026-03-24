@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "minecraft:book"
-    },
-    "r": {
-      "item": "minecraft:rabbit_hide"
-    }
+    "b": "minecraft:book",
+    "r": "minecraft:rabbit_hide"
   },
   "pattern": [
     " r ",

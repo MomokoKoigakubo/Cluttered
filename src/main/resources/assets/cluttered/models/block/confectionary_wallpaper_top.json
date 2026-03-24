@@ -2,6 +2,7 @@
   "parent": "minecraft:block/cube_column",
   "textures": {
     "end": "cluttered:block/confectionary_wallpaper",
-    "side": "cluttered:block/confectionary_wallpaper_top"
+    "side": "cluttered:block/confectionary_wallpaper_top",
+    "particle": "cluttered:block/confectionary_wallpaper"
   }
 }

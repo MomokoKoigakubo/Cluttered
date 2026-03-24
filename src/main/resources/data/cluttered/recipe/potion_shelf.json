@@ -2,18 +2,10 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "g": {
-      "item": "minecraft:gold_nugget"
-    },
-    "l": {
-      "item": "minecraft:glass_pane"
-    },
-    "p": {
-      "item": "minecraft:potion"
-    },
-    "w": {
-      "item": "cluttered:willow_planks"
-    }
+    "g": "minecraft:gold_nugget",
+    "l": "minecraft:glass_pane",
+    "p": "minecraft:potion",
+    "w": "cluttered:willow_planks"
   },
   "pattern": [
     "gwg",

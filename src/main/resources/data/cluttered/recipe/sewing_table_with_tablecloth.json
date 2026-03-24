@@ -2,18 +2,10 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "f": {
-      "tag": "minecraft:wooden_fences"
-    },
-    "l": {
-      "tag": "minecraft:flowers"
-    },
-    "p": {
-      "item": "minecraft:purple_carpet"
-    },
-    "s": {
-      "tag": "minecraft:wooden_slabs"
-    }
+    "f": "#minecraft:wooden_fences",
+    "l": "#minecraft:flowers",
+    "p": "minecraft:purple_carpet",
+    "s": "#minecraft:wooden_slabs"
   },
   "pattern": [
     "plp",

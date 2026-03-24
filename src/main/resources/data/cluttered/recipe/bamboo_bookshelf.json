@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "minecraft:bamboo_block"
-    },
-    "s": {
-      "item": "minecraft:bookshelf"
-    }
+    "b": "minecraft:bamboo_block",
+    "s": "minecraft:bookshelf"
   },
   "pattern": [
     "bsb",

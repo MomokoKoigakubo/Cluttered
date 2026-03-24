@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "p": {
-      "item": "cluttered:sycamore_planks"
-    }
+    "p": "cluttered:sycamore_planks"
   },
   "pattern": [
     "ppp",

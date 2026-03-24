@@ -4,7 +4,8 @@ import com.mojang.serialization.MapCodec;
 import com.mojang.serialization.codecs.RecordCodecBuilder;
 import net.minecraft.core.BlockPos;
 import net.minecraft.core.registries.BuiltInRegistries;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.core.Registry;
+import net.minecraft.resources.Identifier;
 import net.minecraft.util.RandomSource;
 import net.minecraft.util.valueproviders.IntProvider;
 import net.minecraft.world.level.LevelSimulatedReader;
@@ -44,7 +45,7 @@ public class WillowFoliagePlacer extends FoliagePlacer {
         int strandLength;
         boolean longStrand = true;
 
-        Block willowLog = BuiltInRegistries.BLOCK.get(ResourceLocation.fromNamespaceAndPath("cluttered", "willow_log"));
+        Block willowLog = BuiltInRegistries.BLOCK.getValue(Identifier.fromNamespaceAndPath("cluttered", "willow_log"));
 
         for (BlockPos pos : posList){
             if(longStrand){

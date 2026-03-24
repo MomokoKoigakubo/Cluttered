@@ -1,1 +1,7 @@
-{"parent": "minecraft:block/cube_all", "textures": {"all": "cluttered:block/meander_marble"}}
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "cluttered:block/meander_marble",
+    "particle": "cluttered:block/meander_marble"
+  }
+}

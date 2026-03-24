@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "cluttered:block/halloween_wallpaper_top"
+    "all": "cluttered:block/halloween_wallpaper_top",
+    "particle": "cluttered:block/halloween_wallpaper_top"
   }
 }

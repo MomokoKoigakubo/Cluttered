@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "p": {
-      "item": "cluttered:flowering_willow_leaves"
-    }
+    "p": "cluttered:flowering_willow_leaves"
   },
   "pattern": [
     "pp"

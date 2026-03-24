@@ -1,7 +1,7 @@
 {
   "parent": "minecraft:block/cube_all",
-  "render_type": "minecraft:translucent",
   "textures": {
-    "all": "cluttered:block/poplar_window"
+    "all": "cluttered:block/poplar_window",
+    "particle": "cluttered:block/poplar_window"
   }
 }

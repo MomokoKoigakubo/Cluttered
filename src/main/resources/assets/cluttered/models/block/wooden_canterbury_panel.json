@@ -1,1 +1,7 @@
-{"parent": "minecraft:block/cube_all", "textures": {"all": "cluttered:block/wooden_canterbury_panel"}}
+{
+  "parent": "minecraft:block/cube_all",
+  "textures": {
+    "all": "cluttered:block/wooden_canterbury_panel",
+    "particle": "cluttered:block/wooden_canterbury_panel"
+  }
+}

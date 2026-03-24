@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "cluttered:poplar_planks"
-    }
+    "cluttered:poplar_planks"
   ],
   "result": {
     "id": "cluttered:poplar_button",

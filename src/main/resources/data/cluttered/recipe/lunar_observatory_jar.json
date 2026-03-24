@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "minecraft:potion"
-    },
-    {
-      "item": "minecraft:potion"
-    },
-    {
-      "item": "minecraft:glowstone_dust"
-    }
+    "minecraft:potion",
+    "minecraft:potion",
+    "minecraft:glowstone_dust"
   ],
   "result": {
     "id": "cluttered:lunar_observatory_jar",

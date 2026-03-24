@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "l": {
-      "tag": "minecraft:leaves"
-    },
-    "s": {
-      "item": "minecraft:stick"
-    }
+    "l": "#minecraft:leaves",
+    "s": "minecraft:stick"
   },
   "pattern": [
     "l",

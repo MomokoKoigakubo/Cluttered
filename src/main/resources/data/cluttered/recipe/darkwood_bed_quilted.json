@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "minecraft:blue_bed"
-    },
-    "l": {
-      "item": "minecraft:light_blue_bed"
-    },
-    "s": {
-      "item": "minecraft:spruce_log"
-    }
+    "b": "minecraft:blue_bed",
+    "l": "minecraft:light_blue_bed",
+    "s": "minecraft:spruce_log"
   },
   "pattern": [
     "ss",

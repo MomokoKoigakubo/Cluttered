@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "minecraft:water_bucket"
-    },
-    "f": {
-      "tag": "minecraft:flowers"
-    },
-    "g": {
-      "item": "minecraft:glass"
-    }
+    "b": "minecraft:water_bucket",
+    "f": "#minecraft:flowers",
+    "g": "minecraft:glass"
   },
   "pattern": [
     " f ",

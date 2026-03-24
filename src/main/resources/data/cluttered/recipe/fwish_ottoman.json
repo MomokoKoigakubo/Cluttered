@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "minecraft:blue_wool"
-    },
-    "f": {
-      "tag": "minecraft:fishes"
-    }
+    "b": "minecraft:blue_wool",
+    "f": "#minecraft:fishes"
   },
   "pattern": [
     "bbb",

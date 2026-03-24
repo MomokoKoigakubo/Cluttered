@@ -2,18 +2,10 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "c": {
-      "item": "minecraft:chest"
-    },
-    "d": {
-      "item": "minecraft:brown_dye"
-    },
-    "g": {
-      "item": "minecraft:glass_pane"
-    },
-    "p": {
-      "tag": "minecraft:planks"
-    }
+    "c": "minecraft:chest",
+    "d": "minecraft:brown_dye",
+    "g": "minecraft:glass_pane",
+    "p": "#minecraft:planks"
   },
   "pattern": [
     "pg",

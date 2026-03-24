@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "f": {
-      "item": "minecraft:spruce_fence"
-    },
-    "g": {
-      "item": "minecraft:green_carpet"
-    },
-    "r": {
-      "item": "minecraft:red_wool"
-    }
+    "f": "minecraft:spruce_fence",
+    "g": "minecraft:green_carpet",
+    "r": "minecraft:red_wool"
   },
   "pattern": [
     "fgf",

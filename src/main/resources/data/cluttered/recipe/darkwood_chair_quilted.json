@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "minecraft:blue_carpet"
-    },
-    "f": {
-      "item": "minecraft:spruce_fence"
-    },
-    "l": {
-      "item": "minecraft:light_blue_wool"
-    }
+    "b": "minecraft:blue_carpet",
+    "f": "minecraft:spruce_fence",
+    "l": "minecraft:light_blue_wool"
   },
   "pattern": [
     "fbf",

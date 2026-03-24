@@ -2,6 +2,7 @@
   "parent": "minecraft:block/door_bottom_left",
   "textures": {
     "bottom": "cluttered:block/art_nouveau_door_dark_bottom",
-    "top": "cluttered:block/art_nouveau_door_dark_top"
+    "top": "cluttered:block/art_nouveau_door_dark_top",
+    "particle": "cluttered:block/art_nouveau_door_dark_bottom"
   }
 }

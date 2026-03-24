@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "item": "minecraft:black_wool"
-    },
-    "g": {
-      "item": "minecraft:gold_nugget"
-    },
-    "l": {
-      "item": "minecraft:lapis_lazuli"
-    }
+    "b": "minecraft:black_wool",
+    "g": "minecraft:gold_nugget",
+    "l": "minecraft:lapis_lazuli"
   },
   "pattern": [
     "glg",

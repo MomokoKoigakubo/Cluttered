@@ -1,8 +1,9 @@
 package net.redchujelly.cluttered.registry;
 
+import net.fabricmc.fabric.api.object.builder.v1.block.entity.FabricBlockEntityTypeBuilder;
 import net.minecraft.core.Registry;
 import net.minecraft.core.registries.BuiltInRegistries;
-import net.minecraft.resources.ResourceLocation;
+import net.minecraft.resources.Identifier;
 import net.minecraft.world.level.block.entity.BlockEntityType;
 import net.redchujelly.cluttered.ClutteredMod;
 import net.redchujelly.cluttered.block.ClutteredHangingSignBlockEntity;
@@ -20,26 +21,26 @@ public class ModBlockEntities {
     public static void init() {
         STORAGE_BE = Registry.register(
                 BuiltInRegistries.BLOCK_ENTITY_TYPE,
-                ResourceLocation.fromNamespaceAndPath(ClutteredMod.MOD_ID, "storage_block_entity"),
-                BlockEntityType.Builder.of(StorageBlockEntity::new, ModBlocks.getStorageBlocks())
+                Identifier.fromNamespaceAndPath(ClutteredMod.MOD_ID, "storage_block_entity"),
+                FabricBlockEntityTypeBuilder.create(StorageBlockEntity::new, ModBlocks.getStorageBlocks())
                         .build()
         );
         JUKEBOX_BE = Registry.register(
                 BuiltInRegistries.BLOCK_ENTITY_TYPE,
-                ResourceLocation.fromNamespaceAndPath(ClutteredMod.MOD_ID, "jukebox_block_entity"),
-                BlockEntityType.Builder.of(CustomJukeboxBlockEntity::new, ModBlocks.getJukeboxBlocks())
+                Identifier.fromNamespaceAndPath(ClutteredMod.MOD_ID, "jukebox_block_entity"),
+                FabricBlockEntityTypeBuilder.create(CustomJukeboxBlockEntity::new, ModBlocks.getJukeboxBlocks())
                         .build()
         );
         SIGN_BE = Registry.register(
                 BuiltInRegistries.BLOCK_ENTITY_TYPE,
-                ResourceLocation.fromNamespaceAndPath(ClutteredMod.MOD_ID, "sign_block_entity"),
-                BlockEntityType.Builder.of(ClutteredSignBlockEntity::new, ModBlocks.getSignBlocks())
+                Identifier.fromNamespaceAndPath(ClutteredMod.MOD_ID, "sign_block_entity"),
+                FabricBlockEntityTypeBuilder.create(ClutteredSignBlockEntity::new, ModBlocks.getSignBlocks())
                         .build()
         );
         HANGING_SIGN_BE = Registry.register(
                 BuiltInRegistries.BLOCK_ENTITY_TYPE,
-                ResourceLocation.fromNamespaceAndPath(ClutteredMod.MOD_ID, "hanging_sign_block_entity"),
-                BlockEntityType.Builder.of(ClutteredHangingSignBlockEntity::new, ModBlocks.getHangingSignBlocks())
+                Identifier.fromNamespaceAndPath(ClutteredMod.MOD_ID, "hanging_sign_block_entity"),
+                FabricBlockEntityTypeBuilder.create(ClutteredHangingSignBlockEntity::new, ModBlocks.getHangingSignBlocks())
                         .build()
         );
     }

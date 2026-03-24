@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "minecraft:clock"
-    },
-    {
-      "item": "minecraft:spruce_log"
-    }
+    "minecraft:clock",
+    "minecraft:spruce_log"
   ],
   "result": {
     "id": "cluttered:darkwood_clock",

@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "cluttered:item/dynasty_door"
+    "layer0": "cluttered:item/dynasty_door",
+    "particle": "cluttered:item/dynasty_door"
   }
 }

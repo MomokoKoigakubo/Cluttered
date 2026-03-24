@@ -3,6 +3,7 @@
   "textures": {
     "front": "cluttered:block/marble_acanthus",
     "side": "cluttered:block/marble_acanthus",
-    "top": "cluttered:block/marble_acanthus"
+    "top": "cluttered:block/marble_acanthus",
+    "particle": "cluttered:block/marble_acanthus"
   }
 }

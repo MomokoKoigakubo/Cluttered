@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "cluttered:block/diamond_wallpaper_orange"
+    "all": "cluttered:block/diamond_wallpaper_orange",
+    "particle": "cluttered:block/diamond_wallpaper_orange"
   }
 }

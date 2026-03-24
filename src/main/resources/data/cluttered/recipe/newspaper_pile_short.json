@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "i": {
-      "item": "minecraft:ink_sac"
-    },
-    "p": {
-      "item": "minecraft:paper"
-    }
+    "i": "minecraft:ink_sac",
+    "p": "minecraft:paper"
   },
   "pattern": [
     "p",

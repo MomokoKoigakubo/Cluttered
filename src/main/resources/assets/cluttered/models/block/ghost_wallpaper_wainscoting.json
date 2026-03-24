@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "cluttered:block/ghost_wallpaper_wainscoting"
+    "all": "cluttered:block/ghost_wallpaper_wainscoting",
+    "particle": "cluttered:block/ghost_wallpaper_wainscoting"
   }
 }

@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "l": {
-      "item": "minecraft:lectern"
-    },
-    "s": {
-      "item": "minecraft:stick"
-    }
+    "l": "minecraft:lectern",
+    "s": "minecraft:stick"
   },
   "pattern": [
     " l ",

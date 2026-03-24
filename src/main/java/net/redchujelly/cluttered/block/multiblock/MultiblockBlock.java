@@ -8,7 +8,6 @@ import net.minecraft.util.RandomSource;
 import net.minecraft.world.item.context.BlockPlaceContext;
 import net.minecraft.world.level.BlockGetter;
 import net.minecraft.world.level.Level;
-import net.minecraft.world.level.LevelAccessor;
 import net.minecraft.world.level.LevelReader;
 import net.minecraft.world.level.block.Block;
 import net.minecraft.world.level.block.HorizontalDirectionalBlock;
@@ -66,7 +65,7 @@ public class MultiblockBlock extends HorizontalDirectionalBlock {
         BlockPos pos = context.getClickedPos();
         Direction facing = context.getHorizontalDirection();
 
-        if (pos.getY() + multiblockShape.length >= level.getMaxBuildHeight()) return null;
+        if (pos.getY() + multiblockShape.length >= level.getMaxY()) return null;
 
         for (int y = 0; y < multiblockShape.length; y++) {
             for (int x = 0; x < multiblockShape[y].length; x++) {
@@ -87,7 +86,7 @@ public class MultiblockBlock extends HorizontalDirectionalBlock {
 
     @Override
     public void onPlace(BlockState state, Level level, BlockPos pos, BlockState oldState, boolean movedByPiston) {
-        if (!level.isClientSide) {
+        if (!level.isClientSide()) {
             Direction facing = state.getValue(FACING);
             if (state.getValue(partProperty) == 1 && !oldState.is(this)) {
                 for (int y = 0; y < multiblockShape.length; y++) {
@@ -111,23 +110,25 @@ public class MultiblockBlock extends HorizontalDirectionalBlock {
     }
 
     @Override
-    public BlockState updateShape(BlockState state, Direction direction, BlockState neighborState,
-                                  LevelAccessor level, BlockPos pos, BlockPos neighborPos) {
+    protected BlockState updateShape(BlockState state, net.minecraft.world.level.LevelReader levelReader,
+                                     net.minecraft.world.level.ScheduledTickAccess tickAccess, BlockPos pos,
+                                     Direction direction, BlockPos neighborPos, BlockState neighborState,
+                                     net.minecraft.util.RandomSource random) {
         BlockPos state1Pos;
         if (state.getValue(partProperty) != 1) {
-            state1Pos = findPrimaryPos(pos, level);
+            state1Pos = findPrimaryPos(pos, levelReader);
         } else {
             state1Pos = pos;
         }
 
         if (state1Pos != null) {
-            if (!canSurvive(level.getBlockState(state1Pos), level, state1Pos)) {
-                level.scheduleTick(pos, this, 0);
+            if (!canSurvive(levelReader.getBlockState(state1Pos), levelReader, state1Pos)) {
+                tickAccess.scheduleTick(pos, this, 0);
             }
         } else {
-            level.scheduleTick(pos, this, 0);
+            tickAccess.scheduleTick(pos, this, 0);
         }
-        return super.updateShape(state, direction, neighborState, level, pos, neighborPos);
+        return super.updateShape(state, levelReader, tickAccess, pos, direction, neighborPos, neighborState, random);
     }
 
     @Override
@@ -187,7 +188,7 @@ public class MultiblockBlock extends HorizontalDirectionalBlock {
         builder.add(FACING, prop);
     }
 
-    private BlockPos findPrimaryPos(BlockPos currentPos, LevelAccessor level) {
+    private BlockPos findPrimaryPos(BlockPos currentPos, LevelReader level) {
         if (!level.getBlockState(currentPos).hasProperty(FACING)) return null;
         Direction facing = level.getBlockState(currentPos).getValue(FACING);
         int partNum = level.getBlockState(currentPos).getValue(partProperty);

@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "p": {
-      "item": "cluttered:blue_mushroom_planks"
-    },
-    "s": {
-      "item": "minecraft:stick"
-    }
+    "p": "cluttered:blue_mushroom_planks",
+    "s": "minecraft:stick"
   },
   "pattern": [
     "sps",

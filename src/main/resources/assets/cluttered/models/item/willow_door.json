@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "cluttered:item/willow_door"
+    "layer0": "cluttered:item/willow_door",
+    "particle": "cluttered:item/willow_door"
   }
 }

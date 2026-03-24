@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "p": {
-      "item": "minecraft:white_glazed_terracotta"
-    }
+    "p": "minecraft:white_glazed_terracotta"
   },
   "pattern": [
     "pp"

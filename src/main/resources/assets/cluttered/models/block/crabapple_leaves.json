@@ -1,7 +1,7 @@
 {
   "parent": "minecraft:block/cube_all",
-  "render_type": "minecraft:cutout",
   "textures": {
-    "all": "cluttered:block/crabapple_leaves"
+    "all": "cluttered:block/crabapple_leaves",
+    "particle": "cluttered:block/crabapple_leaves"
   }
 }

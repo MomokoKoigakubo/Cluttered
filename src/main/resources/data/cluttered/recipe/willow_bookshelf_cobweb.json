@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "b": {
-      "item": "minecraft:book"
-    },
-    "f": {
-      "item": "minecraft:string"
-    },
-    "p": {
-      "item": "cluttered:willow_planks"
-    }
+    "b": "minecraft:book",
+    "f": "minecraft:string",
+    "p": "cluttered:willow_planks"
   },
   "pattern": [
     "pfp",

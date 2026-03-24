@@ -42,11 +42,11 @@ public class MultiblockBedBlock extends MultiblockBlock {
     @Override
     protected InteractionResult useWithoutItem(BlockState state, Level level, BlockPos pos,
                                                Player player, BlockHitResult hit) {
-        if (level.isClientSide) {
+        if (level.isClientSide()) {
             return InteractionResult.CONSUME;
         }
 
-        if (!level.dimensionType().bedWorks()) {
+        if (!level.dimensionType().hasSkyLight()) {
             level.removeBlock(pos, false);
             level.explode(null, level.damageSources().badRespawnPointExplosion(pos.getCenter()),
                     null, pos.getCenter(), 5.0f, true,
@@ -87,13 +87,12 @@ public class MultiblockBedBlock extends MultiblockBlock {
         }
 
         player.startSleepInBed(sleepPos).ifLeft(problem -> {
-            player.displayClientMessage(problem.getMessage(), true);
+            player.displayClientMessage(problem.message(), true);
         });
 
-        if (!level.isClientSide && player instanceof net.minecraft.server.level.ServerPlayer serverPlayer) {
-            serverPlayer.setRespawnPosition(level.dimension(), sleepPos, player.getYRot(), true, false);
-            net.redchujelly.cluttered.ClutteredMod.LOGGER.info("[Cluttered] Set forced respawn at {} dim={} forced={}",
-                sleepPos, level.dimension().location(), serverPlayer.isRespawnForced());
+        if (!level.isClientSide() && player instanceof net.minecraft.server.level.ServerPlayer serverPlayer) {
+            serverPlayer.setRespawnPosition(new net.minecraft.server.level.ServerPlayer.RespawnConfig(
+                    net.minecraft.world.level.storage.LevelData.RespawnData.of(level.dimension(), sleepPos, player.getYRot(), 0.0f), true), false);
         }
 
         return InteractionResult.SUCCESS;

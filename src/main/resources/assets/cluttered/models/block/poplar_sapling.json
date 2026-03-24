@@ -1,7 +1,7 @@
 {
   "parent": "minecraft:block/cross",
-  "render_type": "minecraft:cutout",
   "textures": {
-    "cross": "cluttered:block/poplar_sapling"
+    "cross": "cluttered:block/poplar_sapling",
+    "particle": "cluttered:block/poplar_sapling"
   }
 }

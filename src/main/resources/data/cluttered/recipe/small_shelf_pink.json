@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "s": {
-      "item": "cluttered:crabapple_slab"
-    }
+    "s": "cluttered:crabapple_slab"
   },
   "pattern": [
     "sss"

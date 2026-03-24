@@ -2,18 +2,10 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "f": {
-      "tag": "minecraft:small_flowers"
-    },
-    "p": {
-      "item": "minecraft:paper"
-    },
-    "t": {
-      "tag": "minecraft:tall_flowers"
-    },
-    "w": {
-      "tag": "minecraft:planks"
-    }
+    "f": "#minecraft:small_flowers",
+    "p": "minecraft:paper",
+    "t": "#minecraft:flowers",
+    "w": "#minecraft:planks"
   },
   "pattern": [
     "ftf",

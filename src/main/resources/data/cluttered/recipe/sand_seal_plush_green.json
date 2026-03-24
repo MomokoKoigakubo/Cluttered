@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "b": {
-      "tag": "minecraft:buttons"
-    },
-    "s": {
-      "tag": "minecraft:sand"
-    },
-    "w": {
-      "item": "minecraft:green_wool"
-    }
+    "b": "#minecraft:buttons",
+    "s": "#minecraft:sand",
+    "w": "minecraft:green_wool"
   },
   "pattern": [
     "bwb",

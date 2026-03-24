@@ -2,18 +2,10 @@
   "type": "minecraft:crafting_shapeless",
   "category": "misc",
   "ingredients": [
-    {
-      "item": "cluttered:murex_cabinet"
-    },
-    {
-      "item": "minecraft:glass_bottle"
-    },
-    {
-      "item": "minecraft:paper"
-    },
-    {
-      "item": "minecraft:bowl"
-    }
+    "cluttered:murex_cabinet",
+    "minecraft:glass_bottle",
+    "minecraft:paper",
+    "minecraft:bowl"
   ],
   "result": {
     "id": "cluttered:murex_cabinet_cluttered",

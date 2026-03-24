@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "t": {
-      "item": "minecraft:purple_concrete"
-    }
+    "t": "minecraft:purple_concrete"
   },
   "pattern": [
     "tt",

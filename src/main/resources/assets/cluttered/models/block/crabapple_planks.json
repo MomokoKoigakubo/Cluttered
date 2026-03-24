@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:block/cube_all",
   "textures": {
-    "all": "cluttered:block/crabapple_planks"
+    "all": "cluttered:block/crabapple_planks",
+    "particle": "cluttered:block/crabapple_planks"
   }
 }

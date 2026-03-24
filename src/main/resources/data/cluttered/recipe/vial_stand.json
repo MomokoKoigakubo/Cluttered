@@ -2,15 +2,9 @@
   "type": "minecraft:crafting_shaped",
   "category": "misc",
   "key": {
-    "j": {
-      "item": "minecraft:potion"
-    },
-    "p": {
-      "tag": "minecraft:wooden_slabs"
-    },
-    "s": {
-      "item": "minecraft:stick"
-    }
+    "j": "minecraft:potion",
+    "p": "#minecraft:wooden_slabs",
+    "s": "minecraft:stick"
   },
   "pattern": [
     "ppp",

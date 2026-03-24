@@ -2,9 +2,7 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "b": {
-      "item": "cluttered:marble_bricks"
-    }
+    "b": "cluttered:marble_bricks"
   },
   "pattern": [
     "bbb"

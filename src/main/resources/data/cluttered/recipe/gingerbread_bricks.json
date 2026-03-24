@@ -2,12 +2,8 @@
   "type": "minecraft:crafting_shaped",
   "category": "building",
   "key": {
-    "b": {
-      "item": "minecraft:brick"
-    },
-    "s": {
-      "item": "minecraft:sugar"
-    }
+    "b": "minecraft:brick",
+    "s": "minecraft:sugar"
   },
   "pattern": [
     "bsb",
